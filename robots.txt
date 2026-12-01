@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /corriges/
 
 Sitemap: https://itineraires-destinations.fr/sitemap.xml

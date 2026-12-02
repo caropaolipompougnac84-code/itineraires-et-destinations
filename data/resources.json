@@ -1,17 +1,17 @@
 {
   "meta": {
     "siteTitle": "Grand Tour",
-    "tagline": "Séquences prêtes à l'emploi · Français, anglais · Tous niveaux",
-    "subtitle": "Ressources Anglais & Lettres · Lycée pro, général, CFA",
+    "tagline": "Séquences prêtes à l'emploi : Français, anglais, tous niveaux",
+    "subtitle": "Ressources Anglais et Lettres, Lycée pro, général, CFA",
     "author": "Madame Carole Paoli Pompougnac",
     "year": 2026,
     "licence": "CC BY-NC-SA",
     "licenceNote": "Vous pouvez utiliser et adapter ces documents en citant leur autrice, sans usage commercial, et en partageant vos versions dans les mêmes conditions.",
-    "facebookPage": "Ressources Anglais & Lettres • Lycée pro, général, CFA",
+    "facebookPage": "Ressources Anglais et Lettres, Lycée pro, général, CFA",
     "facebookSubtitle": "Itinéraires et destinations",
     "facebookUrl": "https://www.facebook.com/profile.php?id=61594707303557",
     "namingConvention": {
-      "titleFormat": "[Matière] · [Niveau] · [Titre de séquence]",
+      "titleFormat": "[Matière], [Niveau] : [Titre de séquence]",
       "idFormat": "[section]-[subject]-[level]-[slug]",
       "dedupeKey": "title + section + subject + level",
       "versions": "Prof / Élève signalés dans materials ou variantes séparées"
@@ -142,14 +142,14 @@
     },
     {
       "id": "segpa-anglais",
-      "name": "Collection Anglais · 6e à 3e · SEGPA",
+      "name": "Collection Anglais, 6e à 3e : SEGPA",
       "section": "segpa",
       "subject": "anglais",
       "description": "Séquences d'anglais pour les niveaux 6e à 3e, y compris SEGPA."
     },
     {
       "id": "segpa-lettres",
-      "name": "Collection Lettres · 6e à 3e · SEGPA",
+      "name": "Collection Lettres, 6e à 3e : SEGPA",
       "section": "segpa",
       "subject": "lettres",
       "description": "Séquences de lettres pour les niveaux 6e à 3e, y compris SEGPA."
@@ -181,12 +181,12 @@
     {
       "id": "lg-lettres-2de-stupeur-et-tremblements",
       "hubOrder": 5,
-      "title": "Lettres · 2de · Séquence 5 · Stupeur et tremblements, Amélie Nothomb",
+      "title": "Lettres, 2de, Séquence 5 : Stupeur et tremblements, Amélie Nothomb",
       "summary": "Amélie Nothomb, 1999 : comment le récit d’une humiliation devient-il, par l’humour et l’écriture, une revanche ? Huit séances en onglets pour le tableau numérique, quatre explications de texte, le film d’Alain Corneau, un oral, un contrôle de lecture et un commentaire. Student version, version prof, version dys.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -203,12 +203,12 @@
     {
       "id": "lg-lettres-2de-devenir-soi-quand-on-est-etranger",
       "hubOrder": 6,
-      "title": "Lettres · 2de · Devenir soi quand on est étranger",
+      "title": "Lettres, 2de : Devenir soi quand on est étranger",
       "summary": "Séquence de français, Seconde générale et technologique : Amélie Nothomb, Stupeur et tremblements, et Jules Vallès, L'Enfant. Dix séances de 55 minutes, minutées sur 52 minutes. Page de présentation.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -223,12 +223,12 @@
     {
       "id": "lp-lettres-2de-devenir-soi-etranger",
       "hubOrder": 1,
-      "title": "Lettres · 2de Bac pro · Devenir soi quand on se sent étranger",
+      "title": "Lettres, 2de Bac pro : Devenir soi quand on se sent étranger",
       "summary": "Séquence de français, Seconde baccalauréat professionnel, objet d'étude « Devenir soi : écritures autobiographiques ». Œuvre : Vallès, L'Enfant. 18 séances de 52 minutes, à onglets, avec fiches, grilles, méthode pour prendre une correction, et évaluations fréquentes.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de Bac pro · lycée professionnel",
+      "levelLabel": "2de Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "identite",
@@ -244,12 +244,12 @@
     {
       "id": "lp-lettres-2de-entre-deux-pays",
       "hubOrder": 2,
-      "title": "Lettres · 2de Bac pro · Entre deux pays",
+      "title": "Lettres, 2de Bac pro : Entre deux pays",
       "summary": "Séquence de français, Seconde baccalauréat professionnel, objet d'étude « Devenir soi : écritures autobiographiques ». Cinq séances de 55 minutes en onglets, spirale de Gorse, version professeur, élève et dys, étude de la langue par paliers, évaluations et flashcards.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de Bac pro · lycée professionnel",
+      "levelLabel": "2de Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "identite",
@@ -264,12 +264,12 @@
     },
     {
       "id": "lp-anglais-2de-adrian-mole",
-      "title": "English · 2de Bac pro · The Secret Diary of Adrian Mole, Aged 13¾",
-      "summary": "Sue Townsend, 1982: how does a teenager's secret diary reveal British family life and society in the 1980s? Ten lessons in tabs for the interactive board, with links to the job and to PFMP; listening, reading, speaking and writing with a timer; four videos; an interactive reading check; a final task and an assessment. Student, teacher and dys versions.",
+      "title": "English, 2de Bac pro : The Secret Diary of Adrian Mole, Aged 13¾",
+      "summary": "Sue Townsend, 1982: how does a teenager's secret diary reveal British family life and society in the 1980s? The sequence follows the novel with links to the job and to PFMP, with video extracts, a reading check, a final task and an assessment.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de Bac pro · vocational pathway · A2 to B1",
+      "levelLabel": "2de Bac pro, vocational pathway, A2 to B1",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -287,12 +287,12 @@
     },
     {
       "id": "lp-anglais-from-vampire-to-superhero",
-      "title": "English · Seconde bac pro · From Vampire to Superhero: Dare to reinvent yourself!",
-      "summary": "Four English lessons, Seconde bac pro, A2+ to B1: how a young artist or a young worker breaks a label and builds a new path. Student, teacher and dys versions.",
+      "title": "English, Seconde bac pro : From Vampire to Superhero: Dare to reinvent yourself!",
+      "summary": "How a young artist or a young worker breaks a label and builds a new path. A Seconde bac pro sequence, A2+ to B1.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "Seconde bac pro · all courses · A2+ to B1",
+      "levelLabel": "Seconde bac pro, all courses, A2+ to B1",
       "collection": "lp-anglais",
       "themes": [
         "culture",
@@ -309,7 +309,7 @@
     },
     {
       "id": "lp-anglais-trades-in-english",
-      "title": "English · CAP, Bac pro and CFA · Learning a Trade, Staying in School",
+      "title": "English, CAP, Bac pro and CFA : Learning a Trade, Staying in School",
       "summary": "Twenty English dialogues between a worker and a customer, for CAP, Bac pro and CFA. Each video has a student sheet and an answer key, in pdf, docx and odt.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -320,7 +320,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "CAP · bac pro · CFA · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -333,7 +333,7 @@
     },
     {
       "id": "lp-anglais-the-parts-of-a-car",
-      "title": "English · CAP, bac pro and CFA · The Parts of a Car",
+      "title": "English, CAP, bac pro and CFA : The Parts of a Car",
       "summary": "Bodywork: name the parts of a car in English, in the workshop and with the customer. A word list, a listening task, definitions, a dialogue, a role play, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -343,7 +343,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "CAP · bac pro · CFA · bodywork · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, bodywork, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -356,7 +356,7 @@
     },
     {
       "id": "lp-anglais-the-plumbers-quote",
-      "title": "English · CAP, bac pro and CFA · The Plumber's Quote",
+      "title": "English, CAP, bac pro and CFA : The Plumber's Quote",
       "summary": "Plumbing: name the parts, the tools and the faults in English, talk to the customer, then write a quote in euros with VAT. A word list, definitions, a dialogue, a role play, a quote game, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -366,7 +366,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "CAP · bac pro · CFA · plumbing · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, plumbing, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -379,7 +379,7 @@
     },
     {
       "id": "lp-anglais-the-electricians-quote",
-      "title": "English · CAP, bac pro and CFA · The Electrician's Quote",
+      "title": "English, CAP, bac pro and CFA : The Electrician's Quote",
       "summary": "Electrical work: name the parts, the tools and the faults in English, talk to the customer, then write a quote in euros with VAT. A word list, definitions, a dialogue, a role play, a quote game, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -389,7 +389,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "CAP · bac pro · CFA · electrical work · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, electrical work, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -403,7 +403,7 @@
     {
       "id": "cfa-anglais-quiz-metiers",
       "hubOrder": 0,
-      "title": "English · Workplace Vocabulary Quiz",
+      "title": "English : Workplace Vocabulary Quiz",
       "summary": "25 short sections for SEGPA and CFA, in simple English.",
       "section": "cfa",
       "subject": "anglais",
@@ -411,7 +411,7 @@
         "tous",
         "cap"
       ],
-      "levelLabel": "SEGPA · CFA",
+      "levelLabel": "SEGPA, CFA",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -422,7 +422,7 @@
     },
     {
       "id": "cfa-anglais-trades-in-english",
-      "title": "English · CAP, Bac pro and CFA · Learning a Trade, Staying in School",
+      "title": "English, CAP, Bac pro and CFA : Learning a Trade, Staying in School",
       "summary": "Twenty English dialogues between a worker and a customer, for CAP, Bac pro and CFA. Each video has a student sheet and an answer key, in pdf, docx and odt.",
       "section": "cfa",
       "subject": "anglais",
@@ -431,7 +431,7 @@
         "cap",
         "bacpro"
       ],
-      "levelLabel": "CAP · bac pro · CFA · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, A2-B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -444,7 +444,7 @@
     },
     {
       "id": "cfa-anglais-the-parts-of-a-car",
-      "title": "English · CAP, bac pro and CFA · The Parts of a Car",
+      "title": "English, CAP, bac pro and CFA : The Parts of a Car",
       "summary": "Bodywork: name the parts of a car in English, in the workshop and with the customer. A word list, a listening task, definitions, a dialogue, a role play, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "cfa",
       "subject": "anglais",
@@ -452,7 +452,7 @@
         "cap",
         "bacpro"
       ],
-      "levelLabel": "CAP · bac pro · CFA · bodywork · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, bodywork, A2-B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -465,7 +465,7 @@
     },
     {
       "id": "cfa-anglais-the-plumbers-quote",
-      "title": "English · CAP, bac pro and CFA · The Plumber's Quote",
+      "title": "English, CAP, bac pro and CFA : The Plumber's Quote",
       "summary": "Plumbing: name the parts, the tools and the faults in English, talk to the customer, then write a quote in euros with VAT. A word list, definitions, a dialogue, a role play, a quote game, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "cfa",
       "subject": "anglais",
@@ -473,7 +473,7 @@
         "cap",
         "bacpro"
       ],
-      "levelLabel": "CAP · bac pro · CFA · plumbing · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, plumbing, A2-B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -486,7 +486,7 @@
     },
     {
       "id": "cfa-anglais-the-electricians-quote",
-      "title": "English · CAP, bac pro and CFA · The Electrician's Quote",
+      "title": "English, CAP, bac pro and CFA : The Electrician's Quote",
       "summary": "Electrical work: name the parts, the tools and the faults in English, talk to the customer, then write a quote in euros with VAT. A word list, definitions, a dialogue, a role play, a quote game, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "cfa",
       "subject": "anglais",
@@ -494,7 +494,7 @@
         "cap",
         "bacpro"
       ],
-      "levelLabel": "CAP · bac pro · CFA · electrical work · A2-B1",
+      "levelLabel": "CAP, bac pro, CFA, electrical work, A2-B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -507,12 +507,12 @@
     },
     {
       "id": "agri-anglais-trades-in-english",
-      "title": "English · CAP Jardinier-paysagiste · Learning a Trade, Staying in School",
+      "title": "English, CAP Jardinier-paysagiste : Learning a Trade, Staying in School",
       "summary": "From twenty English work dialogues: Arthur, a landscape gardener near Beynac, talks with a customer in the garden. The page also brings together other CAP, Bac pro and CFA jobs.",
       "section": "lycee-agricole",
       "subject": "anglais",
       "level": "cap",
-      "levelLabel": "CAP landscape gardener · A2",
+      "levelLabel": "CAP landscape gardener, A2",
       "collection": "agri-anglais",
       "themes": [
         "travail",
@@ -526,12 +526,12 @@
     {
       "id": "segpa-anglais-quiz-metiers",
       "hubOrder": 0,
-      "title": "English · Workplace Vocabulary Quiz",
+      "title": "English : Workplace Vocabulary Quiz",
       "summary": "25 short sections for SEGPA and CFA, in simple English.",
       "section": "segpa",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "SEGPA · CFA",
+      "levelLabel": "SEGPA, CFA",
       "collection": "segpa-anglais",
       "themes": [
         "travail",
@@ -542,12 +542,12 @@
     },
     {
       "id": "segpa-anglais-trades-in-english",
-      "title": "English · 3e SEGPA · Trades in English",
+      "title": "English, 3e SEGPA : Trades in English",
       "summary": "Five very simple English dialogues between a worker and a visitor. Clear language, and jobs presented with respect. Each video has a student sheet and an answer key, in pdf, docx and odt.",
       "section": "segpa",
       "subject": "anglais",
       "level": "3e",
-      "levelLabel": "3e SEGPA · A1",
+      "levelLabel": "3e SEGPA, A1",
       "collection": "segpa-anglais",
       "themes": [
         "travail",
@@ -560,12 +560,12 @@
     },
     {
       "id": "segpa-anglais-ruby-goes-to-school",
-      "title": "English · SEGPA 6e and 5e · Ruby Goes to School",
+      "title": "English, SEGPA 6e and 5e : Ruby Goes to School",
       "summary": "Ruby Bridges goes to a new school in 1960. Norman Rockwell's painting, colours and clothes, a short story in the past, feelings and a postcard to Ruby. Four short lessons, a dys version, a printable worksheet and a Happy Families card game.",
       "section": "segpa",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "SEGPA 6e and 5e · A1 towards A2",
+      "levelLabel": "SEGPA 6e and 5e, A1 towards A2",
       "collection": "segpa-anglais",
       "themes": [
         "culture",
@@ -578,12 +578,12 @@
     },
     {
       "id": "segpa-anglais-masonry-words",
-      "title": "English · SEGPA 4e and 3e · Bricklaying: Building Site Vocabulary",
+      "title": "English, SEGPA 4e and 3e : Bricklaying: Building Site Vocabulary",
       "summary": "Building and housing: site words in simple English. A word list, a dialogue to complete, a role play, a short Gorse spiral and a dys version. Downloads in pdf, docx and odt.",
       "section": "segpa",
       "subject": "anglais",
       "level": "4e",
-      "levelLabel": "SEGPA 4e and 3e · Housing",
+      "levelLabel": "SEGPA 4e and 3e, Housing",
       "collection": "segpa-anglais",
       "themes": [
         "travail",
@@ -596,7 +596,7 @@
     },
     {
       "id": "lp-anglais-s-exprimer-sur-le-lieu-de-travail",
-      "title": "English · CAP and Bac pro · English at Work",
+      "title": "English, CAP and Bac pro : English at Work",
       "summary": "Eight English lessons for CAP (A2) and Bac pro (B1), all courses: speak in the workshop, with a PFMP tutor and with a visitor. Final task: Welcome to the workshop, with a CCF grid marked out of 20. Visual thread: a work by Laurent Proux. Official bulletin, special issue no. 5, 11 April 2019.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -604,7 +604,7 @@
         "tous",
         "2de"
       ],
-      "levelLabel": "CAP and Bac pro · all courses · A2-B1",
+      "levelLabel": "CAP and Bac pro, all courses, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -619,12 +619,12 @@
     },
     {
       "id": "lp-anglais-dolly-parton-american-legacy",
-      "title": "English · Première bac pro · Dolly Parton: An American Legacy",
+      "title": "English, Première bac pro : Dolly Parton: An American Legacy",
       "summary": "Nine lessons in English, Première bac pro, level B1, on Dolly Parton's life, work, generosity and the rumours that followed her death. Official bulletin, special issue no. 5, 11 April 2019. One progression, with Help boxes and Going further boxes inside each lesson.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première bac pro · all pathways · B1",
+      "levelLabel": "Première bac pro, all pathways, B1",
       "collection": "lp-anglais",
       "themes": [
         "culture",
@@ -641,12 +641,12 @@
     },
     {
       "id": "lp-anglais-from-fault-to-quote",
-      "title": "English · Bac pro motocycles · From Fault to Quote",
+      "title": "English, Bac pro motocycles : From Fault to Quote",
       "summary": "The English part of a cross-subject task with the PFMP report: describe a fault on a Bonneville T120, draw up a budget, then contact Triumph in Hinckley by email and by phone. Level A2-B1.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Bac pro · vehicle maintenance, motorcycle option · A2-B1",
+      "levelLabel": "Bac pro, vehicle maintenance, motorcycle option, A2-B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -661,7 +661,7 @@
     {
       "id": "lg-lettres-1re-pot-bouille",
       "hubOrder": 1,
-      "title": "Lettres · Première générale · Pot-Bouille",
+      "title": "Lettres, Première générale : Pot-Bouille",
       "summary": "Séquence de français pour la Première générale, objet d’étude « Le roman et le récit du Moyen Âge au XXIe siècle », parcours « Dévoiler les rouages de la société », autour de Pot-Bouille, Émile Zola, 1882. Huit séances de 55 minutes, minutées sur 52 minutes, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, trois évaluations.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -681,12 +681,12 @@
     {
       "id": "lg-lettres-1re-on-ne-badine-pas-avec-l-amour",
       "hubOrder": 1,
-      "title": "Lettres · 1re · On ne badine pas avec l’amour",
+      "title": "Lettres, 1re : On ne badine pas avec l’amour",
       "summary": "Séquence de français pour la Première, lycée général et technologique. On ne badine pas avec l’amour, Alfred de Musset, 1834. Six séances de 55 minutes, minutées sur 52 minutes. Parcours « Les jeux du cœur et de la parole ».",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -701,12 +701,12 @@
     {
       "id": "lg-lettres-1re-lancelot-chevalier-charrette",
       "hubOrder": 1,
-      "title": "Lettres · 1re · Lancelot ou le Chevalier de la charrette",
+      "title": "Lettres, 1re : Lancelot ou le Chevalier de la charrette",
       "summary": "Séquence de français pour la Première, lycée général et technologique. Jusqu’où l’amour peut-il transformer un héros ? Six séances de 55 minutes, minutées sur 52 minutes, la spirale de Gorse, trois évaluations, une version dys.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -720,12 +720,12 @@
     },
     {
       "id": "lg-lettres-1re-hiroshima-duras",
-      "title": "Lettres · 1re · Hiroshima mon amour, Marguerite Duras : préparer l’oral",
+      "title": "Lettres, 1re : Hiroshima mon amour, Marguerite Duras : préparer l’oral",
       "summary": "Fiche pour préparer l’oral sur le livre de 1960 : exposé, présentation brève pour l’EAF, explication linéaire du prologue, entretien, liens et lexique.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -739,7 +739,7 @@
     },
     {
       "id": "lg-hlp-tle-hiroshima-duras",
-      "title": "HLP · Terminale · Hiroshima mon amour, Marguerite Duras : préparer l’oral",
+      "title": "HLP, Terminale : Hiroshima mon amour, Marguerite Duras : préparer l’oral",
       "summary": "Bibliographie indicative, entrée « L’humain et ses limites ». Fiche pour préparer un oral sur le livre de 1960 : exposé, explication linéaire, entretien, liens et lexique.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -759,7 +759,7 @@
     },
     {
       "id": "lg-hlp-tle-je-est-un-autre",
-      "title": "HLP · Terminale · Je est un autre ? Les métamorphoses du moi",
+      "title": "HLP, Terminale : Je est un autre ? Les métamorphoses du moi",
       "summary": "Huit séances en onglets, la spirale de Gorse, un tableau des approches du moi, un devoir en quatre heures.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -779,12 +779,12 @@
     },
     {
       "id": "lg-anglais-2de-adrian-mole",
-      "title": "English · 2de · The Secret Diary of Adrian Mole, Aged 13¾",
-      "summary": "Sue Townsend, 1982: how does a teenager's secret diary reveal British family life and society in the 1980s? Ten lessons in tabs for the interactive board; listening, reading, speaking and writing with a timer; five videos; an interactive reading check; a final task and an assessment. Student, teacher and dys versions.",
+      "title": "English, 2de : The Secret Diary of Adrian Mole, Aged 13¾",
+      "summary": "Sue Townsend, 1982: how does a teenager's secret diary reveal British family life and society in the 1980s? The sequence follows the novel through listening, reading, speaking and writing, with video extracts, a reading check, a final task and an assessment.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de · general and technological pathway · LVA B1+",
+      "levelLabel": "2de, general and technological pathway, LVA B1+",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -802,8 +802,8 @@
     },
     {
       "id": "lg-option-passing-the-flame",
-      "title": "English · Tle spécialité LLCER · Passing the Flame",
-      "summary": "Othello, or the trap of theatrical illusion: a C1 sequence in English, ten lessons in tabs, towards hypokhâgne and Licence LLCER.",
+      "title": "English, Tle spécialité LLCER : Passing the Flame",
+      "summary": "Othello, or the trap of theatrical illusion: a C1 sequence towards hypokhâgne and Licence LLCER.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tle",
@@ -823,7 +823,7 @@
     },
     {
       "id": "lp-anglais-american-superheroes",
-      "title": "English · 2nde and 1re bac pro · American Superheroes: Mirrors of a Nation",
+      "title": "English, 2nde and 1re bac pro : American Superheroes: Mirrors of a Nation",
       "summary": "Six short lessons in English, built around genuine public-domain Golden Age comic pages, for 2nde and 1re bac pro, level B1. Description first: panels, gutters, balloons, onomatopoeia. A short escape game and a final task.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -831,7 +831,7 @@
         "2de",
         "1re"
       ],
-      "levelLabel": "2nde and 1re · Bac pro",
+      "levelLabel": "2nde and 1re, Bac pro",
       "collection": "lp-anglais",
       "themes": [
         "culture",
@@ -847,12 +847,12 @@
     },
     {
       "id": "meth-preparer-examens-francais",
-      "title": "Méthodologie · Préparer aux examens en français",
+      "title": "Méthodologie : Préparer aux examens en français",
       "summary": "Les ressources de français réunies par examen : brevet (DNB), CAP, bac professionnel, bac de français à l’écrit et à l’oral.",
       "section": "methodologie",
       "subject": "lettres",
       "level": "tous",
-      "levelLabel": "Brevet · CAP · Bac pro · Bac de français",
+      "levelLabel": "Brevet, CAP, Bac pro, Bac de français",
       "collection": "methodologie",
       "methodGroup": "_top",
       "themes": [
@@ -863,12 +863,12 @@
     },
     {
       "id": "meth-preparer-examens-anglais",
-      "title": "English · Exam Skills",
+      "title": "English, Exam Skills",
       "summary": "English exams in one place: DNB (brevet), CAP and CAPA, Bac pro, and the general and technological pathway (LVA, LVB, LLCER, AMC, Grand Oral), with the Gorse spiral.",
       "section": "methodologie",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "DNB · CAP · Bac pro · General and technological pathway",
+      "levelLabel": "DNB, CAP, Bac pro, General and technological pathway",
       "collection": "methodologie",
       "methodGroup": "_top",
       "themes": [
@@ -879,7 +879,7 @@
     },
     {
       "id": "lycee-general-anglais-preparer-examens-anglais",
-      "title": "English · Exam Skills",
+      "title": "English, Exam Skills",
       "summary": "English exams in one place: DNB (brevet), CAP and CAPA, Bac pro, and the general and technological pathway (LVA, LVB, LLCER, AMC, Grand Oral), with the Gorse spiral.",
       "section": "lycee-general",
       "subject": "anglais",
@@ -895,12 +895,12 @@
     },
     {
       "id": "lycee-pro-anglais-preparer-examens-anglais",
-      "title": "English · Exam Skills",
+      "title": "English, Exam Skills",
       "summary": "English exams in one place: DNB (brevet), CAP and CAPA, Bac pro, and the general and technological pathway (LVA, LVB, LLCER, AMC, Grand Oral), with the Gorse spiral.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "CAP · Bac pro",
+      "levelLabel": "CAP, Bac pro",
       "collection": "lp-anglais",
       "themes": [
         "examen"
@@ -911,12 +911,12 @@
     },
     {
       "id": "cfa-anglais-preparer-examens-anglais",
-      "title": "English · Exam Skills",
+      "title": "English, Exam Skills",
       "summary": "English exams in one place: DNB (brevet), CAP and CAPA, Bac pro, and the general and technological pathway (LVA, LVB, LLCER, AMC, Grand Oral), with the Gorse spiral.",
       "section": "cfa",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "CAP and CAPA · Bac pro",
+      "levelLabel": "CAP and CAPA, Bac pro",
       "collection": "cfa-anglais",
       "themes": [
         "examen"
@@ -927,7 +927,7 @@
     },
     {
       "id": "segpa-anglais-preparer-examens-anglais",
-      "title": "English · Exam Skills",
+      "title": "English, Exam Skills",
       "summary": "English exams in one place: DNB (brevet), CAP and CAPA, Bac pro, and the general and technological pathway (LVA, LVB, LLCER, AMC, Grand Oral), with the Gorse spiral.",
       "section": "segpa",
       "subject": "anglais",
@@ -943,12 +943,12 @@
     },
     {
       "id": "lycee-general-lettres-preparer-examens-francais",
-      "title": "Lettres · Préparer aux examens en français",
+      "title": "Lettres : Préparer aux examens en français",
       "summary": "Les ressources de français réunies par examen : brevet (DNB), CAP, bac professionnel, bac de français à l’écrit et à l’oral.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Bac de français · écrit et oral",
+      "levelLabel": "Bac de français, écrit et oral",
       "themes": [
         "examen"
       ],
@@ -959,12 +959,12 @@
     },
     {
       "id": "lycee-pro-lettres-preparer-examens-francais",
-      "title": "Lettres · Préparer aux examens en français",
+      "title": "Lettres : Préparer aux examens en français",
       "summary": "Les ressources de français réunies par examen : brevet (DNB), CAP, bac professionnel, bac de français à l’écrit et à l’oral.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "tous",
-      "levelLabel": "CAP · Bac pro · Bac de français",
+      "levelLabel": "CAP, Bac pro, Bac de français",
       "collection": "lp-lettres",
       "themes": [
         "examen"
@@ -975,12 +975,12 @@
     },
     {
       "id": "cfa-lettres-preparer-examens-francais",
-      "title": "Lettres · Préparer aux examens en français",
+      "title": "Lettres : Préparer aux examens en français",
       "summary": "Les ressources de français réunies par examen : brevet (DNB), CAP, bac professionnel, bac de français à l’écrit et à l’oral.",
       "section": "cfa",
       "subject": "lettres",
       "level": "tous",
-      "levelLabel": "CAP · Bac pro",
+      "levelLabel": "CAP, Bac pro",
       "collection": "cfa-lettres",
       "themes": [
         "examen"
@@ -991,7 +991,7 @@
     },
     {
       "id": "segpa-lettres-preparer-examens-francais",
-      "title": "Lettres · Préparer aux examens en français",
+      "title": "Lettres : Préparer aux examens en français",
       "summary": "Les ressources de français réunies par examen : brevet (DNB), CAP, bac professionnel, bac de français à l’écrit et à l’oral.",
       "section": "segpa",
       "subject": "lettres",
@@ -1007,7 +1007,7 @@
     },
     {
       "id": "meth-oral-du-bac",
-      "title": "Lettres · Méthode · L’oral du bac de français : présenter une œuvre et dialoguer",
+      "title": "Lettres, Méthode : L’oral du bac de français : présenter une œuvre et dialoguer",
       "summary": "Neuf séances pour la lecture à voix haute, l’explication, la présentation d’une œuvre et l’entretien. Une partie complémentaire pour le chef-d’œuvre au CAP et le projet au baccalauréat professionnel. La Boétie et Sarraute, oraux modèles en dialogue, avec la spirale de Gorse.",
       "section": "methodologie",
       "subject": "lettres",
@@ -1024,7 +1024,7 @@
     },
     {
       "id": "meth-dissertation-et-essai",
-      "title": "Lettres · Méthode · Dissertation et essai : les épreuves du bac en marche",
+      "title": "Lettres, Méthode : Dissertation et essai : les épreuves du bac en marche",
       "summary": "Huit séances pour construire une réponse personnelle : ancrer, éprouver, déplacer. Dissertation pour la voie générale, contraction et essai pour la voie technologique, avec la spirale de Gorse.",
       "section": "methodologie",
       "subject": "lettres",
@@ -1041,12 +1041,12 @@
     },
     {
       "id": "lg-anglais-tle-hijacking-the-grid",
-      "title": "English · Tle · Hijacking the Grid",
+      "title": "English, Tle : Hijacking the Grid",
       "summary": "The New York marathon as a force that changes the city and society.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Tle · common core B2 · LLCER to C1",
+      "levelLabel": "Tle, common core B2, LLCER to C1",
       "collection": "lg-anglais",
       "themes": [
         "citoyennete",
@@ -1058,12 +1058,12 @@
     },
     {
       "id": "lg-anglais-ecrit-writing-an-essay",
-      "title": "English · Study Skills · Writing an Essay",
+      "title": "English, Study Skills : Writing an Essay",
       "summary": "Writing method: how to build an essay in English.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "methode",
-      "levelLabel": "1re / Tle · common core B1+ to B2 · LLCER to C1",
+      "levelLabel": "1re / Tle, common core B1+ to B2, LLCER to C1",
       "collection": "lg-anglais",
       "themes": [
         "ecrit",
@@ -1075,15 +1075,15 @@
     },
     {
       "id": "lg-anglais-capital-trap",
-      "title": "English · Capitales · The Capital Trap",
-      "summary": "The largest city is not always the capital: seven B1 lessons on the map of the United States, a road trip and a postcard.",
+      "title": "English, Capitales : The Capital Trap",
+      "summary": "The largest city is not always the capital: a B1 sequence on the map of the United States, a road trip and a postcard.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "2de",
         "1re"
       ],
-      "levelLabel": "2de / 1re · common core B1 / B1+",
+      "levelLabel": "2de / 1re, common core B1 / B1+",
       "collection": "lg-anglais",
       "themes": [
         "culture",
@@ -1095,12 +1095,12 @@
     },
     {
       "id": "lg-anglais-biggest-city-capital",
-      "title": "English · Villes · Is the Biggest City Always the Capital?",
+      "title": "English, Villes : Is the Biggest City Always the Capital?",
       "summary": "From the United States to the Commonwealth: capitals, compromise and debate. Seven lessons for Seconde, LVA B1+.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de · LVA B1+",
+      "levelLabel": "2de, LVA B1+",
       "collection": "lg-anglais",
       "themes": [
         "culture",
@@ -1112,15 +1112,15 @@
     },
     {
       "id": "lg-anglais-licence-to-learn",
-      "title": "English · Licence to Learn",
-      "summary": "MI5, MI6 and the world of James Bond: six lessons of 55 minutes, planned for 52 minutes, ending with a made-up job interview. Common core B1, moving towards B1+ (LVA).",
+      "title": "English : Licence to Learn",
+      "summary": "MI5, MI6 and the world of James Bond, ending with a made-up job interview. Common core B1, moving towards B1+ (LVA).",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "2de",
         "1re"
       ],
-      "levelLabel": "2de / 1re · LVA : B1 to B1+ · general and technological pathway / pro",
+      "levelLabel": "2de / 1re, LVA : B1 to B1+, general and technological pathway / pro",
       "collection": "lg-anglais",
       "themes": [
         "travail",
@@ -1131,14 +1131,14 @@
     },
     {
       "id": "lg-anglais-a-life-in-roles",
-      "title": "English · A Life in Roles: the Biography of Robert Pattinson",
-      "summary": "Robert Pattinson, the new James Bond. How do a biography and a press announcement build the public image of an actor who keeps reinventing himself? Ten lessons, Seconde, English LVA.",
+      "title": "English : A Life in Roles: the Biography of Robert Pattinson",
+      "summary": "Robert Pattinson, the new James Bond. How do a biography and a press announcement build the public image of an actor who keeps reinventing himself? A Seconde sequence, English LVA.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "2de"
       ],
-      "levelLabel": "2de · LVA · general and technological pathway",
+      "levelLabel": "2de, LVA, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "culture"
@@ -1148,12 +1148,12 @@
     },
     {
       "id": "lg-anglais-verdict-of-the-people",
-      "title": "English · 1re · The Verdict of the People",
-      "summary": "American elections, Congress, Puerto Rico and Washington, D.C.: seven Première lessons planned for 52 minutes, with Bingham's paintings and a radio programme. A dys version to use independently (SEGPA, CAP, CFA, Bac pro).",
+      "title": "English, 1re : The Verdict of the People",
+      "summary": "American elections, Congress, Puerto Rico and Washington, D.C., with Bingham's paintings and a radio programme. A dys version can be used independently in SEGPA, CAP, CFA or Bac pro.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "1re · LVA B1+ to B2",
+      "levelLabel": "1re, LVA B1+ to B2",
       "collection": "lg-anglais",
       "themes": [
         "citoyennete",
@@ -1165,12 +1165,12 @@
     },
     {
       "id": "lg-anglais-portrait-queen",
-      "title": "English · The Queen Who Had to Be Seen: Elizabeth II, Image and Power",
-      "summary": "Elizabeth II, image and power: eight Terminale lessons, common core B2 and LLCER speciality towards C1, planned for 52 minutes. Speeches from 1947, 1992, 1997 and 2020, a method for reading portraits, and The Crown as fiction.",
+      "title": "English : The Queen Who Had to Be Seen: Elizabeth II, Image and Power",
+      "summary": "Elizabeth II, image and power, for the Terminale common core (B2) and LLCER speciality (towards C1). Speeches from 1947, 1992, 1997 and 2020, a method for reading portraits, and The Crown as fiction.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "Tle · common core B2 · LLCER to C1",
+      "levelLabel": "Tle, common core B2, LLCER to C1",
       "collection": "lg-anglais",
       "themes": [
         "culture"
@@ -1181,12 +1181,12 @@
     },
     {
       "id": "lg-anglais-1re-tle-king-reigns",
-      "title": "English · 1re / Tle · The King Reigns, Parliament Rules",
+      "title": "English, 1re / Tle : The King Reigns, Parliament Rules",
       "summary": "From Magna Carta to Downing Street: British institutions.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re / Tle · common core B1+ to B2 (1re), B2 (Tle) · LLCER to C1",
+      "levelLabel": "1re / Tle, common core B1+ to B2 (1re), B2 (Tle), LLCER to C1",
       "collection": "lg-anglais",
       "themes": [
         "citoyennete",
@@ -1198,12 +1198,12 @@
     },
     {
       "id": "lg-anglais-tle-who-rules-britain",
-      "title": "English · Tle · Who Rules Britain? Sovereignty, Crown and People",
+      "title": "English, Tle : Who Rules Britain? Sovereignty, Crown and People",
       "summary": "A deeper version of The King Reigns: Magna Carta, 1689, Bagehot, Dicey, Brexit, the 2019 prorogation, Scotland and the vote at sixteen.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Tle · common core B2 · C1 tasks · LLCER to C1",
+      "levelLabel": "Tle, common core B2, C1 tasks, LLCER to C1",
       "collection": "lg-anglais",
       "themes": [
         "citoyennete",
@@ -1217,12 +1217,12 @@
     {
       "id": "lg-anglais-1re-painting-power",
       "hubOrder": 1,
-      "title": "English · 1re · Painting Power: Can a Picture Change History?",
-      "summary": "An English sequence for Première, axis 'Art and Power', B1 to B2. Six lessons of 55 minutes, planned for 52 minutes, with reading, listening, writing and speaking, language study, assessments, a dys version and a version for a student who cannot come to class.",
+      "title": "English, 1re : Painting Power: Can a Picture Change History?",
+      "summary": "An English sequence for Première, on the axis 'Art and Power' (B1 to B2): can a picture change history? A dys version and a version for a student who cannot come to class are included.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway",
+      "levelLabel": "1re, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "culture"
@@ -1234,12 +1234,12 @@
     },
     {
       "id": "lg-anglais-1re-whose-land",
-      "title": "English · 1re · Whose Land, Whose Water?",
-      "summary": "When a government makes promises to Indigenous peoples, who decides about land and water? Eight lessons of 55 minutes, planned for 52 minutes, ending with a citizens' hearing and an open letter. Paths for Bac pro, CAP and a dys version.",
+      "title": "English, 1re : Whose Land, Whose Water?",
+      "summary": "When a government makes promises to Indigenous peoples, who decides about land and water? The sequence ends with a citizens' hearing and an open letter. Paths are also offered for Bac pro, CAP, and a dys version.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re general and technological pathway · LVA B1+ / LVB B1 · bac pro / CAP",
+      "levelLabel": "1re general and technological pathway, LVA B1+ / LVB B1, bac pro / CAP",
       "collection": "lg-anglais",
       "themes": [
         "environnement",
@@ -1251,7 +1251,7 @@
     },
     {
       "id": "anglais-day-in-london",
-      "title": "English · A Day in London",
+      "title": "English : A Day in London",
       "summary": "A day in London, to work on language and culture.",
       "section": "lycee-general",
       "subject": "anglais",
@@ -1272,7 +1272,7 @@
     },
     {
       "id": "anglais-getting-around-london",
-      "title": "English · British Transport: A Long Heritage",
+      "title": "English : British Transport: A Long Heritage",
       "summary": "Getting around London: transport and useful language.",
       "section": "lycee-general",
       "subject": "anglais",
@@ -1280,7 +1280,7 @@
         "tous",
         "2de"
       ],
-      "levelLabel": "Bac pro · general and technological pathway · adapted",
+      "levelLabel": "Bac pro, general and technological pathway, adapted",
       "collection": "lg-anglais",
       "themes": [
         "voyage",
@@ -1293,7 +1293,7 @@
     },
     {
       "id": "lg-lettres-1re-rimbaud-cahier-douai",
-      "title": "Lettres · 1re · Rimbaud, Cahier de Douai : Partir à seize ans",
+      "title": "Lettres, 1re : Rimbaud, Cahier de Douai : Partir à seize ans",
       "summary": "Œuvre au programme 2026-2027, parcours « émancipations créatrices ». Cinq poèmes, la spirale de Gorse, les figures de style.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1309,12 +1309,12 @@
     },
     {
       "id": "lg-lettres-1re-oral-du-bac",
-      "title": "Lettres · 1re · L’oral du bac de français : présenter une œuvre et dialoguer",
+      "title": "Lettres, 1re : L’oral du bac de français : présenter une œuvre et dialoguer",
       "summary": "Neuf séances pour la lecture à voix haute, l’explication, la présentation d’une œuvre et l’entretien. Une partie complémentaire pour le chef-d’œuvre au CAP et le projet au baccalauréat professionnel. La Boétie et Sarraute, oraux modèles en dialogue, avec la spirale de Gorse.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "oral",
@@ -1325,12 +1325,12 @@
     },
     {
       "id": "lg-lettres-1re-dissertation-essai",
-      "title": "Lettres · 1re · Dissertation et essai : les épreuves du bac en marche",
+      "title": "Lettres, 1re : Dissertation et essai : les épreuves du bac en marche",
       "summary": "Huit séances pour construire une réponse personnelle : ancrer, éprouver, déplacer. Dissertation pour la voie générale, contraction et essai pour la voie technologique, avec la spirale de Gorse.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "ecrit",
@@ -1341,7 +1341,7 @@
     },
     {
       "id": "lg-lettres-enjolras-barricade",
-      "title": "Lettres · Enjolras sur la barricade",
+      "title": "Lettres : Enjolras sur la barricade",
       "summary": "Hugo à l'oral : la figure d'Enjolras sur la barricade.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1358,7 +1358,7 @@
     },
     {
       "id": "lg-lettres-1re-quatrieme-pouvoir",
-      "title": "Lettres · 1re · Le quatrième pouvoir",
+      "title": "Lettres, 1re : Le quatrième pouvoir",
       "summary": "Littérature d'idées et presse en Première.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1375,7 +1375,7 @@
     },
     {
       "id": "lg-lettres-1re-boule-de-suif",
-      "title": "Lettres · 1re · Boule de suif",
+      "title": "Lettres, 1re : Boule de suif",
       "summary": "Maupassant : lire et analyser Boule de suif.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1391,7 +1391,7 @@
     },
     {
       "id": "lg-lettres-1re-ponge-perec",
-      "title": "Lettres · 1re · Perec et Ponge",
+      "title": "Lettres, 1re : Perec et Ponge",
       "summary": "Du secret des choses au vertige de la consommation, en Première générale et technologique. Une version Terminale spécialité HLP, pour préparer la classe prépa littéraire et l'université, sera proposée à côté de celle-ci.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1409,7 +1409,7 @@
           "url": "https://itineraires-destinations.fr/perec-et-ponge/"
         },
         {
-          "label": "Terminale spécialité HLP · Préparer la classe prépa littéraire",
+          "label": "Terminale spécialité HLP : Préparer la classe prépa littéraire",
           "url": null,
           "note": "à paraître"
         }
@@ -1417,7 +1417,7 @@
     },
     {
       "id": "lg-lettres-1re-gracq",
-      "title": "Lettres · 1re · En lisant en écrivant : Julien Gracq",
+      "title": "Lettres, 1re : En lisant en écrivant : Julien Gracq",
       "summary": "Lecture, écriture et littérature d'idées. Douze séances, la spirale de Gorse, le lecteur metteur en scène, la chaîne des écrivains, trois évaluations dont un oral.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1439,7 +1439,7 @@
     {
       "id": "lg-lettres-1re-therese-raquin",
       "hubOrder": 1,
-      "title": "Lettres · Première technologique · Thérèse Raquin",
+      "title": "Lettres, Première technologique : Thérèse Raquin",
       "summary": "Séquence de français pour la Première technologique, baccalauréat 2027, objet d’étude « Le roman et le récit du Moyen Âge au XXIe siècle », parcours « Anatomie des passions », autour de Thérèse Raquin, Émile Zola, 1867. Huit séances de 55 minutes, minutées sur 52 minutes, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, trois évaluations.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1458,12 +1458,12 @@
     },
     {
       "id": "lg-lettres-hugo-justice-techno",
-      "title": "Lettres · Bac technologique · Victor Hugo et la justice",
+      "title": "Lettres, Bac technologique : Victor Hugo et la justice",
       "summary": "Le Dernier Jour d'un condamné et Claude Gueux : dix séances, la spirale de Gorse, l'épreuve anticipée de français et le Grand Oral.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Bac technologique · lycée général et technologique",
+      "levelLabel": "Bac technologique, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -1477,7 +1477,7 @@
     },
     {
       "id": "lg-lettres-2de-1re-sapproprier-textes",
-      "title": "Lettres · 2de / 1re · S'approprier des textes, préparer l'épreuve",
+      "title": "Lettres, 2de / 1re : S'approprier des textes, préparer l'épreuve",
       "summary": "Préparation au Bac de français : s'approprier les textes.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1494,7 +1494,7 @@
     },
     {
       "id": "lg-option-jeu-amoureux-theatre",
-      "title": "Lettres · Tle option littérature · Le jeu amoureux au théâtre",
+      "title": "Lettres, Tle option littérature : Le jeu amoureux au théâtre",
       "summary": "Du masque comique à la cruauté tragique : Shakespeare, Marivaux, Musset.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1511,7 +1511,7 @@
     },
     {
       "id": "lg-option-deux-deesses",
-      "title": "Lettres · Tle option littérature · Deux déesses pour ouvrir la modernité",
+      "title": "Lettres, Tle option littérature : Deux déesses pour ouvrir la modernité",
       "summary": "Le mythe chez Barthes, le simulacre chez Baudrillard, Perec et Warhol. Treize séances, un oral sommatif sur un mythe contemporain.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -1531,7 +1531,7 @@
     },
     {
       "id": "lp-anglais-cap-coiffure",
-      "title": "English · CAP Coiffure · Exam Toolkit",
+      "title": "English, CAP Coiffure : Exam Toolkit",
       "summary": "An A2 exam toolkit for CAP hairdressing.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1548,12 +1548,12 @@
     },
     {
       "id": "lp-anglais-cap-exam-toolkit",
-      "title": "English · Exam Toolkit · CAP and CAPA · My Working Day",
+      "title": "English, Exam Toolkit, CAP and CAPA : My Working Day",
       "summary": "An A2 exam toolkit, My Working Day, for several CAP jobs (vocational pathway and CFA) and CAPA jobs (agricultural high school).",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "cap",
-      "levelLabel": "CAP and CAPA · A2",
+      "levelLabel": "CAP and CAPA, A2",
       "collection": "lp-anglais",
       "themes": [
         "examen",
@@ -1564,7 +1564,7 @@
     },
     {
       "id": "lp-anglais-bacpro-english",
-      "title": "English · Bac pro · The Four Skills",
+      "title": "English, Bac pro : The Four Skills",
       "summary": "A Bac pro English path around the four skills, level B1.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1580,7 +1580,7 @@
     },
     {
       "id": "lp-anglais-cours-distance",
-      "title": "English / Lettres · Bac pro · Distance Learning",
+      "title": "English / Lettres, Bac pro : Distance Learning",
       "summary": "Resources for Bac pro distance learning in English and in French.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1596,8 +1596,8 @@
     },
     {
       "id": "lp-anglais-sky-house",
-      "title": "English · Bac pro · Sky House Penthouse: Billionaires' Row, New York",
-      "summary": "New York real estate: a sequence in five lessons.",
+      "title": "English, Bac pro : Sky House Penthouse: Billionaires' Row, New York",
+      "summary": "A sequence on New York real estate.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tous",
@@ -1613,7 +1613,7 @@
     },
     {
       "id": "lp-anglais-english-speaking-world-celebrations",
-      "title": "English · Bac pro · English-Speaking World Celebrations",
+      "title": "English, Bac pro : English-Speaking World Celebrations",
       "summary": "Celebrations of the English-speaking world, month by month through the school year. On air starts with Hogmanay, New Year in Scotland, then students present another celebration of the year in the same short form.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "lp-anglais-destination-australia",
-      "title": "English · Terminale · Head off to Australia",
+      "title": "English, Terminale : Head off to Australia",
       "summary": "A year in Australia: a working-holiday visa, budget, work, transport and daily life. Thirteen lessons for Terminale bac pro and Terminale, plus the assessment.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1649,7 +1649,7 @@
     },
     {
       "id": "lp-anglais-every-vocational-year",
-      "title": "English · CAP à Bac pro · English for every vocational year",
+      "title": "English, CAP à Bac pro : English for every vocational year",
       "summary": "Work English from CAP (A2) to Bac pro (B1 to B2).",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1664,7 +1664,7 @@
     },
     {
       "id": "lp-anglais-may-i-help-you",
-      "title": "English · Bac pro · May I help you?",
+      "title": "English, Bac pro : May I help you?",
       "summary": "English for shops and sales, Bac pro, level B1.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1681,7 +1681,7 @@
     },
     {
       "id": "lp-anglais-behind-the-pass",
-      "title": "English · Bac pro · Behind the Pass",
+      "title": "English, Bac pro : Behind the Pass",
       "summary": "Work English for the kitchen, Bac pro, level B1.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1697,7 +1697,7 @@
     },
     {
       "id": "lp-anglais-day-at-the-fair",
-      "title": "English · Bac pro / agricole · A Day at the Fair",
+      "title": "English, Bac pro / agricole : A Day at the Fair",
       "summary": "Selling local products at the fair (B1).",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1714,7 +1714,7 @@
     },
     {
       "id": "lp-anglais-say-it-in-english",
-      "title": "English · Bac pro · Say it in English",
+      "title": "English, Bac pro : Say it in English",
       "summary": "Speaking practice in English for Bac pro, level B1.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -1730,12 +1730,12 @@
     },
     {
       "id": "lp-lettres-tle-mangez-le",
-      "title": "Lettres · Tle Bac pro · Mangez-le si vous voulez : Jean Teulé",
+      "title": "Lettres, Tle Bac pro : Mangez-le si vous voulez : Jean Teulé",
       "summary": "Séquence de français, Terminale baccalauréat professionnel : Mangez-le si vous voulez de Jean Teulé. La mécanique d'emballement de la rumeur, autour du drame de Hautefaye, le 16 août 1870. Huit séances, schéma final, traces écrites, devoir et évaluation.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "tle",
-      "levelLabel": "Tle Bac pro · lycée professionnel",
+      "levelLabel": "Tle Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -1751,7 +1751,7 @@
     {
       "id": "lp-lettres-2de-une-information",
       "hubOrder": 4,
-      "title": "Lettres · 2de Bac pro · Une information, plusieurs récits",
+      "title": "Lettres, 2de Bac pro : Une information, plusieurs récits",
       "summary": "La montagne Pelée en 1902 : la première note, deux journaux et deux récits, les images, le prisonnier miraculé, les sources scientifiques d'aujourd'hui. Dix séances de 52 minutes pour vérifier, comparer et écrire une brève puis un article sourcé ; langue évaluée à chaque séance, version dys.",
       "section": "lycee-pro",
       "subject": "lettres",
@@ -1770,7 +1770,7 @@
     },
     {
       "id": "lp-lettres-chef-doeuvre-hesperides",
-      "title": "Lettres · Bac pro · Du Jardin des Hespérides au chef-d'œuvre",
+      "title": "Lettres, Bac pro : Du Jardin des Hespérides au chef-d'œuvre",
       "summary": "Projet chef-d'œuvre, aussi adaptable en SEGPA 4e à 3e.",
       "section": "lycee-pro",
       "subject": "lettres",
@@ -1787,12 +1787,12 @@
     },
     {
       "id": "lp-lettres-hugo-justice-pro",
-      "title": "Lettres · Bac professionnel · Victor Hugo et la justice",
+      "title": "Lettres, Bac professionnel : Victor Hugo et la justice",
       "summary": "Le Dernier Jour d'un condamné et Claude Gueux : dix séances, la spirale de Gorse, un oral pédagogique et un écrit associé.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Bac professionnel · lycée professionnel",
+      "levelLabel": "Bac professionnel, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -1806,12 +1806,12 @@
     },
     {
       "id": "lp-lettres-compte-rendu-pfmp-motocycles",
-      "title": "Lettres · Bac professionnel · Rendre compte d'une PFMP, option motocycles",
+      "title": "Lettres, Bac professionnel : Rendre compte d'une PFMP, option motocycles",
       "summary": "Modèle pédagogique pour aider un élève de baccalauréat professionnel Maintenance des véhicules, option motocycles, à rendre compte d'une PFMP : cadre officiel, consignes, passage à l'oral, grille et exemple fictif dans une concession Triumph.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "tle",
-      "levelLabel": "Bac professionnel · lycée professionnel",
+      "levelLabel": "Bac professionnel, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "ecrit",
@@ -1826,7 +1826,7 @@
     },
     {
       "id": "cfa-anglais-production",
-      "title": "English / French · CFA Production Resources",
+      "title": "English / French : CFA Production Resources",
       "summary": "Resources for apprentices in the Production pathway.",
       "section": "cfa",
       "subject": "anglais",
@@ -1842,7 +1842,7 @@
     },
     {
       "id": "cfa-lettres-cap-cfa",
-      "title": "Lettres · CAP / CFA · Lire, écrire, parler au travail",
+      "title": "Lettres, CAP / CFA : Lire, écrire, parler au travail",
       "summary": "Français professionnel pour le CAP et le CFA.",
       "section": "cfa",
       "subject": "lettres",
@@ -1860,7 +1860,7 @@
     },
     {
       "id": "cfa-lettres-preparer-oral",
-      "title": "Lettres · CFA · Préparer l'oral",
+      "title": "Lettres, CFA : Préparer l'oral",
       "summary": "Préparation de l'oral en français pour le CFA.",
       "section": "cfa",
       "subject": "lettres",
@@ -1877,7 +1877,7 @@
     },
     {
       "id": "cfa-anglais-kitchen",
-      "title": "English · CAP / CFA · Kitchen and Everyday Life",
+      "title": "English, CAP / CFA : Kitchen and Everyday Life",
       "summary": "Words for the kitchen and daily life (CAP A2), in simple English.",
       "section": "cfa",
       "subject": "anglais",
@@ -1893,7 +1893,7 @@
     },
     {
       "id": "agri-parcours-lycees-agricoles",
-      "title": "English / Lettres · Lycées agricoles · CAP to BTSA",
+      "title": "English / Lettres, Lycées agricoles : CAP to BTSA",
       "summary": "English and French paths for agricultural high schools.",
       "section": "lycee-agricole",
       "subject": "anglais",
@@ -1910,7 +1910,7 @@
     },
     {
       "id": "agri-anglais-what-is-this-called",
-      "title": "English · Agricole / CFA · What is this called?",
+      "title": "English, Agricole / CFA : What is this called?",
       "summary": "Words for the kitchen and the farm, in simple English.",
       "section": "lycee-agricole",
       "subject": "anglais",
@@ -1926,7 +1926,7 @@
     },
     {
       "id": "agri-lettres-btsa-etranger",
-      "title": "Lettres · BTSA · L'Étranger : l'individu face aux normes et à l'Absurde",
+      "title": "Lettres, BTSA : L'Étranger : l'individu face aux normes et à l'Absurde",
       "summary": "Camus en BTSA (M22) : l'individu face aux normes.",
       "section": "lycee-agricole",
       "subject": "lettres",
@@ -1942,7 +1942,7 @@
     },
     {
       "id": "agri-lettres-tle-terre-zola",
-      "title": "Lettres · Tle · La Terre d'Émile Zola et les missions de l'enseignement agricole",
+      "title": "Lettres, Tle : La Terre d'Émile Zola et les missions de l'enseignement agricole",
       "summary": "Zola et le Grand Oral dans l'enseignement agricole.",
       "section": "lycee-agricole",
       "subject": "lettres",
@@ -1960,7 +1960,7 @@
     },
     {
       "id": "segpa-anglais-5e-english-in-cinquieme",
-      "title": "English · 5e · English Cinquième: Full-Year Course",
+      "title": "English, 5e : English Cinquième: Full-Year Course",
       "summary": "A full year of English in cinquième, LVA A2 / LVB A1+, with simple units on life in the UK.",
       "section": "segpa",
       "subject": "anglais",
@@ -1977,7 +1977,7 @@
     },
     {
       "id": "segpa-gerex-6e-3e",
-      "title": "English / French · 6e to 3e · GEREX Units",
+      "title": "English / French, 6e to 3e : GEREX Units",
       "summary": "GEREX sequences to support learners from 6e to 3e, in simple language.",
       "section": "segpa",
       "subject": "anglais",
@@ -1993,7 +1993,7 @@
     },
     {
       "id": "meth-signaux-de-classe",
-      "title": "Méthodologie · Les signaux de classe",
+      "title": "Méthodologie : Les signaux de classe",
       "summary": "Un code couleur pour participer sans s'exposer : trois ardoises sur pique, un classeur noté, et une sortie de cours prévue avec la vie scolaire.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2009,7 +2009,7 @@
     },
     {
       "id": "meth-gerex-pepite",
-      "title": "Méthodologie · GEREX, une pépite à redécouvrir",
+      "title": "Méthodologie : GEREX, une pépite à redécouvrir",
       "summary": "Présentation de GEREX pour retrouver des outils utiles en classe.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2026,7 +2026,7 @@
     },
     {
       "id": "meth-theatre-lire-dire-jouer",
-      "title": "Lettres · Méthode · Le théâtre : lire, dire, jouer",
+      "title": "Lettres, Méthode : Le théâtre : lire, dire, jouer",
       "summary": "Approche du théâtre : lire, dire et jouer les textes.",
       "section": "methodologie",
       "subject": "lettres",
@@ -2044,7 +2044,7 @@
     },
     {
       "id": "meth-english-punctuation",
-      "title": "English · Study Skills · Punctuation Practice",
+      "title": "English, Study Skills : Punctuation Practice",
       "summary": "Practice exercises on English punctuation.",
       "section": "methodologie",
       "subject": "anglais",
@@ -2061,12 +2061,12 @@
     },
     {
       "id": "meth-writing-an-essay",
-      "title": "English · Study Skills · Writing an Essay",
+      "title": "English, Study Skills : Writing an Essay",
       "summary": "Writing method: how to build an essay in English.",
       "section": "methodologie",
       "subject": "anglais",
       "level": "methode",
-      "levelLabel": "1re / Tle · common core B1+ to B2 · LLCER to C1",
+      "levelLabel": "1re / Tle, common core B1+ to B2, LLCER to C1",
       "collection": "methodologie",
       "themes": [
         "ecrit",
@@ -2079,7 +2079,7 @@
     },
     {
       "id": "meth-resumer-argumenter",
-      "title": "Méthodologie · Résumer et argumenter",
+      "title": "Méthodologie : Résumer et argumenter",
       "summary": "Méthodes pour résumer un texte et construire une argumentation.",
       "section": "methodologie",
       "subject": "lettres",
@@ -2097,7 +2097,7 @@
     },
     {
       "id": "meth-apprendre-a-apprendre",
-      "title": "Méthodologie · Apprendre à apprendre",
+      "title": "Méthodologie : Apprendre à apprendre",
       "summary": "Pistes pour aider les élèves à apprendre efficacement.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2114,7 +2114,7 @@
     },
     {
       "id": "meth-tomber-amoureux-etude",
-      "title": "Méthodologie · Tomber amoureux de l'étude",
+      "title": "Méthodologie : Tomber amoureux de l'étude",
       "summary": "Donner le goût de l'étude et de la curiosité intellectuelle.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2131,7 +2131,7 @@
     },
     {
       "id": "meth-cours-distance-bis",
-      "title": "Méthodologie · Cours à distance",
+      "title": "Méthodologie : Cours à distance",
       "summary": "Organiser et animer des cours à distance en français et en anglais.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2148,7 +2148,7 @@
     },
     {
       "id": "meth-evaluer-progresser",
-      "title": "Méthodologie · Évaluer pour faire progresser",
+      "title": "Méthodologie : Évaluer pour faire progresser",
       "summary": "Évaluation au service des progrès des élèves.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2165,12 +2165,12 @@
     },
     {
       "id": "meth-expanding-vocabulary",
-      "title": "English · Study Skills · Building Your Vocabulary",
+      "title": "English, Study Skills : Building Your Vocabulary",
       "summary": "A workshop to build a wider English vocabulary.",
       "section": "methodologie",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "1re / Tle · general and technological pathway",
+      "levelLabel": "1re / Tle, general and technological pathway",
       "collection": "methodologie",
       "themes": [
         "culture"
@@ -2182,7 +2182,7 @@
     },
     {
       "id": "meth-fiches-gerex",
-      "title": "Méthodologie · Fiches GEREX",
+      "title": "Méthodologie, Fiches GEREX",
       "summary": "Fiches GEREX pour le français et l'anglais, du CAP au Bac général et technologique.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2199,7 +2199,7 @@
     },
     {
       "id": "meth-espace-soutien-gerex",
-      "title": "Méthodologie · Espace soutien GEREX",
+      "title": "Méthodologie : Espace soutien GEREX",
       "summary": "Espace de soutien s'appuyant sur les outils GEREX.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2216,7 +2216,7 @@
     },
     {
       "id": "meth-ecouter-noter-retenir",
-      "title": "Méthodologie · Écouter, noter, retenir",
+      "title": "Méthodologie : Écouter, noter, retenir",
       "summary": "Prise de notes pour le post-bac (BTS, IUT, université).",
       "section": "methodologie",
       "subject": "transversal",
@@ -2234,7 +2234,7 @@
     },
     {
       "id": "meth-pedagogie-reussite",
-      "title": "Méthodologie · Pédagogie de la réussite",
+      "title": "Méthodologie : Pédagogie de la réussite",
       "summary": "Repères pour une pédagogie orientée vers la réussite, et la série My Working Day en anglais.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2253,7 +2253,7 @@
     },
     {
       "id": "meth-trame-batir-annee",
-      "title": "Méthodologie · Trame : bâtir l'année",
+      "title": "Méthodologie : Trame : bâtir l'année",
       "summary": "Progression annuelle en français et en anglais, de la Seconde à la Terminale.",
       "section": "methodologie",
       "subject": "transversal",
@@ -2270,7 +2270,7 @@
     },
     {
       "id": "segpa-lettres-4e-annee-brevet",
-      "title": "Français 4e : toute l'année · Vers le brevet : les capacités travaillées dès la 4e",
+      "title": "Français 4e : toute l'année. Vers le brevet : les capacités travaillées dès la 4e",
       "summary": "La 4e comme année tournant : les cinq questionnements du programme, cours complets, traces écrites, travail à la maison, langue, oral, exposés, évaluations et grilles, et des premiers pas vers la 3e.",
       "section": "segpa",
       "subject": "lettres",
@@ -2291,7 +2291,7 @@
     },
     {
       "id": "segpa-lettres-3e-annee-dnb",
-      "title": "Français · 3e · Toute l'année et préparation complète au DNB 2026",
+      "title": "Français, 3e : Toute l'année et préparation complète au DNB 2026",
       "summary": "Parcours de français pour la troisième : dictée, rédaction, réécriture et oral, pour préparer le DNB 2026.",
       "section": "segpa",
       "subject": "lettres",
@@ -2312,7 +2312,7 @@
     },
     {
       "id": "segpa-anglais-4e-english-quatrieme",
-      "title": "English · 4e · English Quatrième: Full-Year Course",
+      "title": "English, 4e : English Quatrième: Full-Year Course",
       "summary": "A full year of English in quatrième, taught step by step.",
       "section": "segpa",
       "subject": "anglais",
@@ -2333,7 +2333,7 @@
     },
     {
       "id": "segpa-anglais-3e-english-troisieme",
-      "title": "English · 3e · English Troisième: Full-Year Course",
+      "title": "English, 3e : English Troisième: Full-Year Course",
       "summary": "A full year of English in troisième, with DNB preparation through continuous classroom assessment.",
       "section": "segpa",
       "subject": "anglais",
@@ -2354,12 +2354,12 @@
     },
     {
       "id": "segpa-brevet-preparation-dnb",
-      "title": "Français · 3e · Préparation au brevet",
+      "title": "Français, 3e : Préparation au brevet",
       "summary": "Panneau dédié au DNB 2026 : dictée, rédaction, réécriture, oral.",
       "section": "segpa",
       "subject": "lettres",
       "level": "brevet",
-      "levelLabel": "3e · DNB 2026",
+      "levelLabel": "3e, DNB 2026",
       "collection": "segpa-lettres",
       "group": "brevet",
       "themes": [
@@ -2374,7 +2374,7 @@
     },
     {
       "id": "lg-hlp-tle-formes-qui-parlent",
-      "title": "HLP · Terminale · Les Voix du silence : Malraux face à Gombrich, Benjamin et Barthes",
+      "title": "HLP, Terminale : Les Voix du silence : Malraux face à Gombrich, Benjamin et Barthes",
       "summary": "Le musée imaginaire de Malraux face à Gombrich, Benjamin, Barthes et Merleau-Ponty : 15 séances de 52 minutes, œuvres commentées, dissertation, commentaire et colle pour préparer l'hypokhâgne.",
       "section": "lycee-general",
       "subject": "lettres",
@@ -2390,12 +2390,12 @@
     },
     {
       "id": "lp-anglais-banksy-who-owns-an-anonymous-voice",
-      "title": "English · Seconde bac pro · Banksy: Who Owns an Anonymous Voice?",
-      "summary": "Six lessons in English, Seconde bac pro, levels A2 and B1. Banksy's works are read as visual slogans: what the image says, to whom, and in what tone. Civil identity remains a press claim. Official bulletin, special issue no. 5, 11 April 2019. Two pathways in every lesson.",
+      "title": "English, Seconde bac pro : Banksy: Who Owns an Anonymous Voice?",
+      "summary": "Banksy's works are read as visual slogans: what the image says, to whom, and in what tone. Civil identity remains a press claim. Official bulletin, special issue no. 5, 11 April 2019. Two pathways run through the sequence (Seconde bac pro, A2 and B1).",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "Seconde bac pro · all courses · A2 and B1",
+      "levelLabel": "Seconde bac pro, all courses, A2 and B1",
       "collection": "lp-anglais",
       "themes": [
         "culture",
@@ -2412,12 +2412,12 @@
     },
     {
       "id": "lp-anglais-2de-my-place-my-job-my-voice",
-      "title": "English · 2de Bac pro · My Place, My Job, My Voice",
-      "summary": "Does my job define me, or can I make it my own? Eight lessons of 52 minutes, in tabs, with young British workers (videos from the National Careers Service). Listening, reading, speaking and writing in every lesson; grammar, vocabulary and pronunciation practised and assessed; two assessments; student, teacher and dys versions.",
+      "title": "English, 2de Bac pro : My Place, My Job, My Voice",
+      "summary": "Does my job define me, or can I make it my own? Young British workers appear in videos from the National Careers Service. The sequence is built around listening, reading, speaking and writing, and ends with two assessments.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de Bac pro · vocational pathway · A2 to B1",
+      "levelLabel": "2de Bac pro, vocational pathway, A2 to B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -2434,12 +2434,12 @@
     },
     {
       "id": "lg-anglais-dune-who-speaks-for-the-desert",
-      "title": "English · 1re technologique · Who Speaks for the Desert?",
+      "title": "English, 1re technologique : Who Speaks for the Desert?",
       "summary": "An English sequence on Frank Herbert's first novel, Dune (1965), for Première technologique, LVA and LVB, B1-B2. Main axis: Art and Power (official bulletin no. 22, 29 May 2025). In the line of warning fictions, with the Orwell sequence in Terminale. A study of Ravage and a crossed sequence will follow.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première technologique · general and technological pathway · LVA and LVB · B1-B2",
+      "levelLabel": "Première technologique, general and technological pathway, LVA and LVB, B1-B2",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -2456,12 +2456,12 @@
     },
     {
       "id": "lg-anglais-2de-can-a-country-remember",
-      "title": "English · 2de · Can a Country Remember? Aboriginal Australia Today",
-      "summary": "Can a country remember? Eight lessons of 52 minutes, in tabs, on Aboriginal culture in today's Australia (axis 3 of the 2025 programme): Budj Bim and the songlines, three works seen on museum sites, the 2008 apology at B1 level, languages, sport and music today, and the 2018 Games. Listening, reading, speaking and writing in every lesson; grammar, vocabulary and pronunciation assessed; a final audio guide; student, teacher and dys versions.",
+      "title": "English, 2de : Can a Country Remember? Aboriginal Australia Today",
+      "summary": "Can a country remember? A sequence on Aboriginal culture in today's Australia (axis 3 of the 2025 programme): Budj Bim and the songlines, three works seen on museum sites, the 2008 apology, languages, sport and music today, and the 2018 Games. The work ends with an audio guide.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de general and technological pathway · A2+ to B1+",
+      "levelLabel": "2de general and technological pathway, A2+ to B1+",
       "collection": "lg-anglais",
       "themes": [
         "culture",
@@ -2478,12 +2478,12 @@
     },
     {
       "id": "lg-lettres-1re-ravage-quand-la-machine-sarrete",
-      "title": "Lettres · 1re technologique · Quand la machine s'arrête",
+      "title": "Lettres, 1re technologique : Quand la machine s'arrête",
       "summary": "Séquence de Lettres sur Ravage de René Barjavel (1943), Première technologique, lycée général et technologique. Lecture cursive, pour la seconde partie de l'oral et l'entraînement au commentaire. Objet d'étude : le roman et le récit du Moyen Âge au XXIe siècle. Huit séances, la spirale de Gorse, trois explications linéaires, un commentaire guidé et un oral blanc. Dans le fil des fictions d'avertissement, avec la séquence Orwell en Terminale et la séquence d'anglais Who Speaks for the Desert?",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première technologique · lycée général et technologique",
+      "levelLabel": "Première technologique, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2499,12 +2499,12 @@
     },
     {
       "id": "lg-lettres-1re-dune-ravage-celui-qui-sauve",
-      "title": "Lettres · 1re technologique · Celui qui sauve, celui qui règne",
+      "title": "Lettres, 1re technologique : Celui qui sauve, celui qui règne",
       "summary": "Séquence croisée de littérature comparée, Première technologique, lycée général et technologique, sur Dune de Frank Herbert (1965) et Ravage de René Barjavel (1943). Question directrice : la dystopie a-t-elle une origine, ou est-elle devenue un genre, voire un sous-genre littéraire ? Problématique comparative : quand un monde perd ce dont il dépend, celui qui le sauve devient-il son maître ? Huit séances, la spirale de Gorse, un fil anglais, des exercices, une évaluation sommative écrite sur 20 avec grille, une présentation orale sur 20, et une séance pour s'approprier d'autres œuvres afin de classer les deux romans. Après Who Speaks for the Desert? et Quand la machine s'arrête.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première technologique · lycée général et technologique",
+      "levelLabel": "Première technologique, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2520,7 +2520,7 @@
     },
     {
       "id": "lp-lettres-tle-preparer-ecrit-bac-pro",
-      "title": "Lettres · Tle Bac pro · Préparer l’écrit du bac professionnel",
+      "title": "Lettres, Tle Bac pro : Préparer l’écrit du bac professionnel",
       "summary": "Modules pour préparer l’écrit de français du baccalauréat professionnel, à répartir sur la Première et la Terminale : lire un corpus, construire un écrit argumentatif, avec la spirale de Gorse, autour du programme limitatif « Rythmes et cadences de la vie moderne : quel temps pour soi ? ».",
       "section": "lycee-pro",
       "subject": "lettres",
@@ -2528,7 +2528,7 @@
         "tle",
         "bac"
       ],
-      "levelLabel": "Tle Bac pro · lycée professionnel",
+      "levelLabel": "Tle Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "ecrit",
@@ -2541,7 +2541,7 @@
     },
     {
       "id": "meth-preparer-ecrit-bac-pro",
-      "title": "Lettres · Méthode · Préparer l’écrit du bac professionnel",
+      "title": "Lettres, Méthode : Préparer l’écrit du bac professionnel",
       "summary": "Modules pour préparer l’écrit de français du baccalauréat professionnel, à répartir sur la Première et la Terminale : lecture d’un corpus et écrit argumentatif, avec la spirale de Gorse, les mots du sujet, l’art de citer et la ponctuation.",
       "section": "methodologie",
       "subject": "lettres",
@@ -2560,12 +2560,12 @@
     },
     {
       "id": "cfa-lettres-preparer-ecrit-bac-pro",
-      "title": "Lettres · CFA · Préparer l’écrit du bac professionnel",
+      "title": "Lettres, CFA : Préparer l’écrit du bac professionnel",
       "summary": "Modules pour préparer l’écrit de français du baccalauréat professionnel, à répartir sur la Première et la Terminale, pour les apprentis en CFA comme pour les élèves sous statut scolaire : lecture d’un corpus et écrit argumentatif, avec la spirale de Gorse.",
       "section": "cfa",
       "subject": "lettres",
       "level": "bacpro",
-      "levelLabel": "Bac pro · CFA",
+      "levelLabel": "Bac pro, CFA",
       "collection": "cfa-lettres",
       "themes": [
         "ecrit",
@@ -2579,12 +2579,12 @@
     {
       "id": "lp-lettres-2de-test-positionnement",
       "hubOrder": 6,
-      "title": "Lettres · 2de Bac pro · Se préparer au test de positionnement",
+      "title": "Lettres, 2de Bac pro : Se préparer au test de positionnement",
       "summary": "Séance de français, 52 minutes, pour préparer le test de positionnement en début de Seconde professionnelle et de Seconde générale et technologique : format du QCM, entraînement à l’écrit, à l’oral et en langue, grille d’auto-révision.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de Bac pro · lycée professionnel",
+      "levelLabel": "2de Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "examen",
@@ -2599,12 +2599,12 @@
     {
       "id": "lp-lettres-2de-la-parole-qui-agit",
       "hubOrder": 3,
-      "title": "Lettres · 2de Bac pro · La parole qui agit",
+      "title": "Lettres, 2de Bac pro : La parole qui agit",
       "summary": "Les Fourberies de Scapin, La Fontaine, Cyrano et Jaurès : peut-on tout obtenir avec des mots ? Dix séances de 52 minutes, oral et plaidoyer, langue notée, version dys.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de Bac pro · lycée professionnel",
+      "levelLabel": "2de Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2620,12 +2620,12 @@
     },
     {
       "id": "lp-lettres-bacpro-lever-de-rideau",
-      "title": "Lettres · Bac pro · Lever de rideau : entrer au théâtre",
+      "title": "Lettres, Bac pro : Lever de rideau : entrer au théâtre",
       "summary": "Molière, Yasmina Reza et Jean-Michel Ribes : lire, dire et jouer le théâtre. Onze leçons en onglets, spirale de Gorse, quiz, ateliers d'écriture et de jeu, versions élève, prof, dys et élève absent, dossiers en pdf, Word et LibreOffice.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "Bac pro · lycée professionnel",
+      "levelLabel": "Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2642,12 +2642,12 @@
     {
       "id": "lg-lettres-2de-test-positionnement",
       "hubOrder": 7,
-      "title": "Lettres · 2de · Se préparer au test de positionnement",
+      "title": "Lettres, 2de : Se préparer au test de positionnement",
       "summary": "Séance de français, 52 minutes, pour préparer le test de positionnement en début de Seconde professionnelle et de Seconde générale et technologique : format du QCM, entraînement à l’écrit, à l’oral et en langue, grille d’auto-révision.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "examen",
@@ -2662,11 +2662,11 @@
     },
     {
       "id": "lg-lettres-2de-posseder-les-autres",
-      "title": "Lettres · 2de · Posséder les autres ?",
+      "title": "Lettres, 2de : Posséder les autres ?",
       "summary": "L'Avare de Molière : peut-on aimer quelqu'un que l'on veut posséder ? Dix séances de 52 minutes, explication linéaire, commentaire, note d'intention, deux mises en scène, langue évaluée, version dys.",
       "section": "lycee-general",
       "subject": "lettres",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2682,11 +2682,11 @@
     },
     {
       "id": "lg-lettres-2de-informer-prendre-parti",
-      "title": "Lettres · 2de · Informer, est-ce déjà prendre parti ?",
+      "title": "Lettres, 2de : Informer, est-ce déjà prendre parti ?",
       "summary": "Hugo à l'Assemblée (1849), Zola dans L'Aurore (1898), Albert Londres au bagne (1923) : peut-on défendre une cause sans faire dire aux faits ce que l'on veut ? Dix séances de 52 minutes, une et caricature, contraction, CDI, débat réglé, article sourcé, langue évaluée à chaque séance, version dys.",
       "section": "lycee-general",
       "subject": "lettres",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "medias",
@@ -2703,11 +2703,11 @@
     },
     {
       "id": "lg-lettres-2de-rire-suffit-il-a-penser",
-      "title": "Lettres · 2de · Le rire suffit-il à penser ? (Voltaire, Candide)",
+      "title": "Lettres, 2de : Le rire suffit-il à penser ? (Voltaire, Candide)",
       "summary": "Candide en lecture intégrale : l'ironie de l'incipit, la « boucherie héroïque », Lisbonne et « tout est bien », l'Eldorado, l'esclave de Surinam, le jardin. Dix séances de 52 minutes, commentaire guidé, chapitre inédit à la manière de Voltaire, réponse argumentée, langue évaluée à chaque séance, version dys.",
       "section": "lycee-general",
       "subject": "lettres",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2723,12 +2723,12 @@
     },
     {
       "id": "lp-anglais-2de-team-spirit",
-      "title": "English · 2de Bac pro · Team Spirit. Sport, Fair Play and Working Together",
-      "summary": "Rules or trust: what makes a real team? Eight lessons of 52 minutes, in tabs: fair play in Rio, the rules of netball, a fire crew, Margaret Maughan and the birth of the Paralympic Games, a sports day to organise, pétanque explained to a penfriend, then a team pitch and a fair-play charter. Listening, reading, speaking and writing in every lesson, language assessed, dys version.",
+      "title": "English, 2de Bac pro : Team Spirit. Sport, Fair Play and Working Together",
+      "summary": "Rules or trust: what makes a real team? Fair play in Rio, the rules of netball, a fire crew, Margaret Maughan and the birth of the Paralympic Games, a sports day to organise, and pétanque explained to a penfriend. Students then write a team pitch and a fair-play charter.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de Bac pro · vocational pathway · A2 to B1",
+      "levelLabel": "2de Bac pro, vocational pathway, A2 to B1",
       "collection": "lp-anglais",
       "themes": [
         "citoyennete",
@@ -2745,11 +2745,11 @@
     },
     {
       "id": "lg-lettres-2de-un-valet-sur-le-trone",
-      "title": "Lettres · 2de · Un valet sur le trône ? (Victor Hugo, Ruy Blas)",
+      "title": "Lettres, 2de : Un valet sur le trône ? (Victor Hugo, Ruy Blas)",
       "summary": "Un laquais devenu duc et ministre peut-il échapper à sa condition ? Ruy Blas en œuvre intégrale, deux mises en scène de la tirade, une tirade écrite puis jouée, Ubu roi en lecture cursive. Dix séances minutées, langue, évaluations et corrigés.",
       "section": "lycee-general",
       "subject": "lettres",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2765,12 +2765,12 @@
     },
     {
       "id": "lg-anglais-2de-many-voices-one-commonwealth",
-      "title": "English · 2de · Many Voices, One Commonwealth?",
-      "summary": "Can one language carry different stories? Eight lessons of 52 minutes, in tabs, on English-language literature of the Commonwealth (axis 6 of the 2025 programme): Tagore, Sarojini Naidu, Katherine Mansfield, Chimamanda Ngozi Adichie, Claude McKay, Henry Lawson, Stephen Leacock and the Commonwealth Charter, a structured debate, a class anthology and a two-minute oral presentation. Listening, reading, speaking and writing in every lesson; grammar, vocabulary and pronunciation assessed; a review grid that counts towards the mark; student, teacher and dys versions.",
+      "title": "English, 2de : Many Voices, One Commonwealth?",
+      "summary": "Can one language carry different stories? A reading of English-language literature of the Commonwealth (axis 6 of the 2025 programme): Tagore, Sarojini Naidu, Katherine Mansfield, Chimamanda Ngozi Adichie, Claude McKay, Henry Lawson, Stephen Leacock and the Commonwealth Charter. The sequence leads to a structured debate, a class anthology and a short oral presentation.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "2de general and technological pathway · A2+ to B1+",
+      "levelLabel": "2de general and technological pathway, A2+ to B1+",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -2789,12 +2789,12 @@
     {
       "id": "lp-lettres-2de-dire-mon-metier",
       "hubOrder": 5,
-      "title": "Lettres · 2de pro · Dire mon métier",
+      "title": "Lettres, 2de pro : Dire mon métier",
       "summary": "Séquence de français, Seconde professionnelle, perspective « Dire, écrire, lire le métier ». Six séances de 55 minutes en onglets, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, évaluations et flashcards.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de Bac pro · lycée professionnel",
+      "levelLabel": "2de Bac pro, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2813,12 +2813,12 @@
     {
       "id": "lg-lettres-2de-francais-seconde-progressions",
       "hubOrder": 0,
-      "title": "Lettres · 2de générale et technologique · Le français en Seconde : les progressions de l'année",
+      "title": "Lettres, 2de générale et technologique : Le français en Seconde : les progressions de l'année",
       "summary": "Le parcours de l'année en six séquences, chacune ouverte par un tableau de maître, avec la spirale de Gorse, des leçons de 52 minutes, le calendrier 2026-2027 et la fiche en gros caractères en pdf, docx et odt.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2834,12 +2834,12 @@
     {
       "id": "lg-lettres-2de-le-droit-d-aimer",
       "hubOrder": 1,
-      "title": "Lettres · 2de · Séquence 1 · Le droit d’aimer, le droit de souffrir",
+      "title": "Lettres, 2de, Séquence 1 : Le droit d’aimer, le droit de souffrir",
       "summary": "La poésie du Moyen Âge au XVIIIe siècle : comment des femmes poètes ont-elles osé dire « je » pour dire l’amour et la douleur ? Marie de France, Christine de Pizan, Louise Labé, Pernette du Guillet. Dix leçons en onglets, spirale de Gorse, fiche professeur, corrigé, fiches élèves et version dys.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2856,12 +2856,12 @@
     {
       "id": "lg-lettres-2de-rire-de-ce-qui-fait-peur",
       "hubOrder": 4,
-      "title": "Lettres · 2de · Séquence 4 · Rire de ce qui fait peur",
+      "title": "Lettres, 2de, Séquence 4 : Rire de ce qui fait peur",
       "summary": "Molière, Le Malade imaginaire, 1673 : peut-on rire de la maladie et de la peur de mourir ? Dix leçons de 52 minutes en onglets, spirale de Gorse, évaluations. Le théâtre du XVIIe au XXIe siècle.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée général et technologique",
+      "levelLabel": "2de, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -2877,12 +2877,12 @@
     },
     {
       "id": "lp-lettres-2de-francais-seconde-progressions",
-      "title": "Lettres · 2de Bac pro · Le français en Seconde : les progressions de l'année",
+      "title": "Lettres, 2de Bac pro : Le français en Seconde : les progressions de l'année",
       "summary": "Le parcours de l'année en quatre séquences, chacune ouverte par un tableau de maître, avec la spirale de Gorse, des leçons de 52 minutes, le calendrier 2026-2027 qui place la PFMP et la fiche en gros caractères en pdf, docx et odt.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "2de · lycée professionnel",
+      "levelLabel": "2de, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2899,12 +2899,12 @@
     {
       "id": "lp-lettres-1re-dame-aux-camelias",
       "hubOrder": 1,
-      "title": "Lettres · Première professionnelle · La Dame aux camélias",
+      "title": "Lettres, Première professionnelle : La Dame aux camélias",
       "summary": "Séquence de français pour la Première bac pro, objet d’étude « Lire et suivre un personnage : itinéraires romanesques », autour de La Dame aux camélias, Alexandre Dumas fils, 1848. Huit séances de 55 minutes, minutées sur 52 minutes, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, évaluations.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première professionnelle · lycée professionnel",
+      "levelLabel": "Première professionnelle, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2919,12 +2919,12 @@
     {
       "id": "lp-lettres-1re-vipere-au-poing",
       "hubOrder": 1,
-      "title": "Lettres · Première professionnelle · Vipère au poing",
+      "title": "Lettres, Première professionnelle : Vipère au poing",
       "summary": "Séquence de français pour la Première bac pro, objet d’étude « Lire et suivre un personnage : itinéraires romanesques », autour de Vipère au poing, Hervé Bazin, 1948. Huit séances de 55 minutes, minutées sur 52 minutes, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, trois évaluations.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première professionnelle · lycée professionnel",
+      "levelLabel": "Première professionnelle, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2939,12 +2939,12 @@
     {
       "id": "lp-lettres-1re-poete-artisan-des-mots",
       "hubOrder": 1,
-      "title": "Lettres · Première professionnelle · Le poète, artisan des mots",
+      "title": "Lettres, Première professionnelle : Le poète, artisan des mots",
       "summary": "Séquence de français, Première professionnelle, objet d’étude « Créer, fabriquer : l’invention et l’imaginaire », autour d’Apollinaire, Calligrammes, 1918. Six séances de 55 minutes en onglets, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, évaluations et flashcards.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première professionnelle · lycée professionnel",
+      "levelLabel": "Première professionnelle, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -2960,12 +2960,12 @@
     {
       "id": "cfa-anglais-bp-green-at-work",
       "hubOrder": 1,
-      "title": "English · CFA / BP · Green at Work",
-      "summary": "An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). Six lessons of 55 minutes, planned for 52 minutes. Can a worker really make a difference for the planet? Language study, assessments, a dys version and a version for a student who cannot come to class.",
+      "title": "English, CFA / BP : Green at Work",
+      "summary": "Can a worker really make a difference for the planet? An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). A dys version and a version for a student who cannot come to class are included.",
       "section": "cfa",
       "subject": "anglais",
       "level": "bp",
-      "levelLabel": "CFA · vocational diploma (BP) · A2 to B1",
+      "levelLabel": "CFA, vocational diploma (BP), A2 to B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail",
@@ -2979,12 +2979,12 @@
     {
       "id": "cfa-anglais-bp-safe-at-work",
       "hubOrder": 2,
-      "title": "English · CFA / BP · Safe at Work",
-      "summary": "An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). Six lessons of 55 minutes, planned for 52 minutes. Safety at work: whose task is it? Language study, assessments, a dys version and a version for a student who cannot come to class.",
+      "title": "English, CFA / BP : Safe at Work",
+      "summary": "Safety at work: whose task is it? An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). A dys version and a version for a student who cannot come to class are included.",
       "section": "cfa",
       "subject": "anglais",
       "level": "bp",
-      "levelLabel": "CFA · vocational diploma (BP) · A2 to B1",
+      "levelLabel": "CFA, vocational diploma (BP), A2 to B1",
       "collection": "cfa-anglais",
       "themes": [
         "travail"
@@ -2996,12 +2996,12 @@
     },
     {
       "id": "lp-anglais-can-we-trust-what-we-see",
-      "title": "English · Première bac pro · Can We Trust What We See?",
+      "title": "English, Première bac pro : Can We Trust What We See?",
       "summary": "Seven lessons in English, Première bac pro, from B1 towards B1+, on whether we can still believe our eyes in a world of filters, edited photos and computer-generated images. Cover: Holbein, The Ambassadors. Official sources, fact checks, and a final task as a trainee social media assistant.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première bac pro · B1 to B1+",
+      "levelLabel": "Première bac pro, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "medias",
@@ -3017,12 +3017,12 @@
     },
     {
       "id": "lg-anglais-1re-can-we-still-trust-what-we-see-online",
-      "title": "English · Première, lycée général et technologique · Can We Trust What We See Online?",
+      "title": "English, Première, lycée général et technologique : Can We Trust What We See Online?",
       "summary": "Seven lessons in English, Première, English LVA, towards B1+ (B2 tasks for stretch), on who decides what we see in a world of edited, staged and computer-generated images. Cover: The Conjurer (L'Escamoteur), follower of Hieronymus Bosch.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première · general and technological pathway · English LVA · towards B1+",
+      "levelLabel": "Première, general and technological pathway, English LVA, towards B1+",
       "collection": "lg-anglais",
       "themes": [
         "medias",
@@ -3038,7 +3038,7 @@
     },
     {
       "id": "lg-anglais-destination-australia",
-      "title": "English · Terminale · Head off to Australia",
+      "title": "English, Terminale : Head off to Australia",
       "summary": "A year in Australia: a working-holiday visa, budget, work, transport and daily life. Thirteen lessons for Terminale bac pro and Terminale, plus the assessment.",
       "section": "lycee-general",
       "subject": "anglais",
@@ -3058,7 +3058,7 @@
     },
     {
       "id": "lg-anglais-expanding-vocabulary",
-      "title": "English · Study Skills · Building Your Vocabulary",
+      "title": "English, Study Skills : Building Your Vocabulary",
       "summary": "A workshop to build a wider English vocabulary.",
       "section": "lycee-general",
       "subject": "anglais",
@@ -3066,7 +3066,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "1re / Tle · general and technological pathway",
+      "levelLabel": "1re / Tle, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "culture"
@@ -3077,12 +3077,12 @@
     },
     {
       "id": "lg-anglais-english-punctuation",
-      "title": "English · Study Skills · Punctuation Practice",
+      "title": "English, Study Skills : Punctuation Practice",
       "summary": "Practice exercises on English punctuation.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "Method · A2 to B1 · general and technological pathway",
+      "levelLabel": "Method, A2 to B1, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "ecrit"
@@ -3093,15 +3093,15 @@
     },
     {
       "id": "lp-anglais-licence-to-learn",
-      "title": "English · Licence to Learn",
-      "summary": "MI5, MI6 and the world of James Bond: six lessons of 55 minutes, planned for 52 minutes, ending with a made-up job interview. Common core B1, moving towards B1+ (LVA).",
+      "title": "English : Licence to Learn",
+      "summary": "MI5, MI6 and the world of James Bond, ending with a made-up job interview. Common core B1, moving towards B1+ (LVA).",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": [
         "2de",
         "1re"
       ],
-      "levelLabel": "2de / 1re · LVA : B1 to B1+ · general and technological pathway / pro",
+      "levelLabel": "2de / 1re, LVA : B1 to B1+, general and technological pathway / pro",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3112,12 +3112,12 @@
     },
     {
       "id": "lp-anglais-1re-whose-land",
-      "title": "English · 1re · Whose Land, Whose Water?",
-      "summary": "When a government makes promises to Indigenous peoples, who decides about land and water? Eight lessons of 55 minutes, planned for 52 minutes, ending with a citizens' hearing and an open letter. Paths for Bac pro, CAP and a dys version.",
+      "title": "English, 1re : Whose Land, Whose Water?",
+      "summary": "When a government makes promises to Indigenous peoples, who decides about land and water? The sequence ends with a citizens' hearing and an open letter. Paths are also offered for Bac pro, CAP, and a dys version.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re general and technological pathway · LVA B1+ / LVB B1 · bac pro / CAP",
+      "levelLabel": "1re general and technological pathway, LVA B1+ / LVB B1, bac pro / CAP",
       "collection": "lp-anglais",
       "themes": [
         "environnement",
@@ -3129,12 +3129,12 @@
     },
     {
       "id": "lp-anglais-2de-green-at-work",
-      "title": "English · Seconde professionnelle · Green at Work",
-      "summary": "An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). Six lessons of 55 minutes, planned for 52 minutes. Can a worker really make a difference for the planet? Language study, assessments, a dys version and a version for a student who cannot come to class.",
+      "title": "English, Seconde professionnelle : Green at Work",
+      "summary": "Can a worker really make a difference for the planet? An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). A dys version and a version for a student who cannot come to class are included.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "Seconde bac pro · Bac pro · LVA · A2 to B1",
+      "levelLabel": "Seconde bac pro, Bac pro, LVA, A2 to B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3147,12 +3147,12 @@
     },
     {
       "id": "lp-anglais-2de-safe-at-work",
-      "title": "English · Seconde professionnelle · Safe at Work",
-      "summary": "An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). Six lessons of 55 minutes, planned for 52 minutes. Safety at work: whose task is it? Language study, assessments, a dys version and a version for a student who cannot come to class.",
+      "title": "English, Seconde professionnelle : Safe at Work",
+      "summary": "Safety at work: whose task is it? An English sequence for Seconde bac pro, also usable in CFA and for a vocational diploma (BP). A dys version and a version for a student who cannot come to class are included.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "2de",
-      "levelLabel": "Seconde bac pro · Bac pro · LVA · A2 to B1",
+      "levelLabel": "Seconde bac pro, Bac pro, LVA, A2 to B1",
       "collection": "lp-anglais",
       "themes": [
         "travail"
@@ -3164,12 +3164,12 @@
     },
     {
       "id": "lp-anglais-english-punctuation",
-      "title": "English · Study Skills · Punctuation Practice",
+      "title": "English, Study Skills : Punctuation Practice",
       "summary": "Practice exercises on English punctuation.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tous",
-      "levelLabel": "Method · A2 to B1 · Bac pro",
+      "levelLabel": "Method, A2 to B1, Bac pro",
       "collection": "lp-anglais",
       "themes": [
         "ecrit"
@@ -3180,7 +3180,7 @@
     },
     {
       "id": "lp-anglais-quiz-metiers",
-      "title": "English · CAP / Bac pro · Workplace Vocabulary Quiz",
+      "title": "English, CAP / Bac pro : Workplace Vocabulary Quiz",
       "summary": "An English word quiz by job, for CAP, CFA and Bac pro. One page per section, a dys version, and sheets in pdf, docx and odt.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -3188,7 +3188,7 @@
         "tous",
         "cap"
       ],
-      "levelLabel": "CAP / CFA · Bac pro",
+      "levelLabel": "CAP / CFA, Bac pro",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3199,7 +3199,7 @@
     },
     {
       "id": "lp-anglais-kitchen",
-      "title": "English · CAP / CFA · Kitchen and Everyday Life",
+      "title": "English, CAP / CFA : Kitchen and Everyday Life",
       "summary": "Words for the kitchen and daily life (CAP A2), in simple English.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -3215,7 +3215,7 @@
     },
     {
       "id": "lp-anglais-production",
-      "title": "English / French · CFA Production Resources",
+      "title": "English / French : CFA Production Resources",
       "summary": "Resources for apprentices in the Production pathway.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -3231,12 +3231,12 @@
     },
     {
       "id": "lp-anglais-london-global-metropolis",
-      "title": "English · Première bac pro / CFA · London: Global Metropolis",
-      "summary": "Seven lessons of 52 minutes on London as a world city: urban geography, services, transport, dialogues, reported speech, email and a pitch. Tabs for the interactive board, answers you can show, a dys version, and sheets in pdf, docx and odt.",
+      "title": "English, Première bac pro / CFA : London: Global Metropolis",
+      "summary": "London as a world city: urban geography, services, transport, dialogues, reported speech, email and a pitch. A dys version is included.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première bac pro · CFA apprentices · B1 to B1+",
+      "levelLabel": "Première bac pro, CFA apprentices, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "voyage",
@@ -3248,12 +3248,12 @@
     },
     {
       "id": "lp-anglais-a-wedding-in-scotland",
-      "title": "English · Première bac pro / CFA · A Wedding in Scotland",
-      "summary": "Seven lessons of 52 minutes to organise a wedding in Scotland for French guests: place, budget, traditions, welcome, reported speech, Keats. Tabs, answers you can show, a dys version, and sheets in pdf, docx and odt.",
+      "title": "English, Première bac pro / CFA : A Wedding in Scotland",
+      "summary": "A sequence to organise a wedding in Scotland for French guests: place, budget, traditions, welcome, reported speech, Keats. A dys version is included.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première bac pro · CFA apprentices · B1 to B1+",
+      "levelLabel": "Première bac pro, CFA apprentices, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "voyage",
@@ -3265,12 +3265,12 @@
     },
     {
       "id": "agri-anglais-cap-exam-toolkit",
-      "title": "English · Exam Toolkit · CAP and CAPA · My Working Day",
+      "title": "English, Exam Toolkit, CAP and CAPA : My Working Day",
       "summary": "An A2 exam toolkit, My Working Day, for several CAP jobs (vocational pathway and CFA) and CAPA jobs (agricultural high school).",
       "section": "lycee-agricole",
       "subject": "anglais",
       "level": "cap",
-      "levelLabel": "CAP and CAPA · A2",
+      "levelLabel": "CAP and CAPA, A2",
       "collection": "agri-anglais",
       "themes": [
         "examen",
@@ -3281,7 +3281,7 @@
     },
     {
       "id": "agri-anglais-day-at-the-fair",
-      "title": "English · Bac pro / agricole · A Day at the Fair",
+      "title": "English, Bac pro / agricole : A Day at the Fair",
       "summary": "Selling local products at the fair (B1).",
       "section": "lycee-agricole",
       "subject": "anglais",
@@ -3298,12 +3298,12 @@
     },
     {
       "id": "lp-anglais-safe-at-work-next-step",
-      "title": "English · Terminale bac pro · Safe at Work, Next Step",
-      "summary": "How do you keep a visitor, and a colleague, safe in your workplace? Six lessons of 55 minutes, for team-teaching, from Lewis Hine's photograph Power house mechanic, 1920. This sequence follows Safe at Work (Seconde).",
+      "title": "English, Terminale bac pro : Safe at Work, Next Step",
+      "summary": "How do you keep a visitor, and a colleague, safe in your workplace? A sequence for team-teaching, from Lewis Hine's photograph Power house mechanic, 1920. This sequence follows Safe at Work (Seconde).",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3317,12 +3317,12 @@
     },
     {
       "id": "lp-anglais-the-headline-and-the-shop-floor",
-      "title": "English · Terminale bac pro · The Headline and the Shop Floor",
-      "summary": "What do you do when a story about your workplace is circulating? Six lessons of 55 minutes, as a workplace role play: the student is on PFMP, and a story is going around about the company. Engraving by William Hogarth, The Times, Plate I, 1762.",
+      "title": "English, Terminale bac pro : The Headline and the Shop Floor",
+      "summary": "What do you do when a story about your workplace is circulating? A workplace role play: the student is on PFMP, and a story is going around about the company. Engraving by William Hogarth, The Times, Plate I, 1762.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "medias",
@@ -3336,12 +3336,12 @@
     },
     {
       "id": "lp-anglais-a-public-holiday",
-      "title": "English · Terminale bac pro · A Public Holiday",
-      "summary": "How do you welcome visitors on a public holiday? Six lessons of 55 minutes, with a final task: prepare and present a stand or a welcome for a British or Irish public holiday. Painting by William Powell Frith, The Derby Day, Tate Britain.",
+      "title": "English, Terminale bac pro : A Public Holiday",
+      "summary": "How do you welcome visitors on a public holiday? The final task is to prepare and present a stand or a welcome for a British or Irish public holiday. Painting by William Powell Frith, The Derby Day, Tate Britain.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3355,12 +3355,12 @@
     },
     {
       "id": "lp-anglais-talk-to-the-team",
-      "title": "English · Terminale bac pro · Talk to the Team",
-      "summary": "How do you hand over a job clearly, and listen in return? Six lessons of 55 minutes, as a role play: one colleague leaves a post and another one arrives. Painting by Ford Madox Brown, Work, Manchester Art Gallery.",
+      "title": "English, Terminale bac pro : Talk to the Team",
+      "summary": "How do you hand over a job clearly, and listen in return? A role play: one colleague leaves a post and another one arrives. Painting by Ford Madox Brown, Work, Manchester Art Gallery.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3373,12 +3373,12 @@
     },
     {
       "id": "lp-anglais-green-shift-at-work",
-      "title": "English · Terminale bac pro · Green Shift at Work",
-      "summary": "What change at work is worth defending, in English, as part of your chef-d'œuvre? Six lessons of 55 minutes, linked to the chef-d'œuvre. Painting by Winslow Homer, The Veteran in a New Field, The Metropolitan Museum of Art.",
+      "title": "English, Terminale bac pro : Green Shift at Work",
+      "summary": "What change at work is worth defending, in English, as part of your chef-d'œuvre? The sequence is linked to the chef-d'œuvre. Painting by Winslow Homer, The Veteran in a New Field, The Metropolitan Museum of Art.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "environnement",
@@ -3392,12 +3392,12 @@
     },
     {
       "id": "lp-anglais-who-decides-at-home",
-      "title": "English · Terminale bac pro · Who Decides at Home?",
-      "summary": "Who decides, and how can a worker or a citizen be heard? Six lessons of 55 minutes to prepare the CCF and the one-off exam, situations A and B. Aquatint by Rowlandson and Pugin, The House of Commons.",
+      "title": "English, Terminale bac pro : Who Decides at Home?",
+      "summary": "Who decides, and how can a worker or a citizen be heard? A sequence to prepare the CCF and the one-off exam, situations A and B. Aquatint by Rowlandson and Pugin, The House of Commons.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale bac pro · all courses · B1 to B1+",
+      "levelLabel": "Terminale bac pro, all courses, B1 to B1+",
       "collection": "lp-anglais",
       "themes": [
         "citoyennete",
@@ -3411,12 +3411,12 @@
     },
     {
       "id": "fle-le-francais-du-cm2",
-      "title": "FLE · Le français du CM2 · Édition spéciale Emir",
+      "title": "FLE, Le français du CM2 : Édition spéciale Emir",
       "summary": "Cahier de français du CM2, en français et en géorgien : 21 leçons à cliquer, du niveau A1+ au niveau B1.",
       "section": "fle",
       "subject": "fle",
       "level": "cm2",
-      "levelLabel": "CM2 · FLE · A1+ à B1",
+      "levelLabel": "CM2, FLE, A1+ à B1",
       "collection": "fle",
       "themes": [],
       "url": "https://itineraires-destinations.fr/fle/le-francais-du-cm2/",
@@ -3426,12 +3426,12 @@
     },
     {
       "id": "lg-lettres-1re-discours-servitude-volontaire",
-      "title": "Lettres · 1re · Discours de la servitude volontaire, Étienne de La Boétie",
+      "title": "Lettres, 1re : Discours de la servitude volontaire, Étienne de La Boétie",
       "summary": "Séquence de français pour la Première générale et technologique : Étienne de La Boétie, Discours de la servitude volontaire, vers 1548. Objet d’étude : la littérature d’idées du XVIe au XVIIIe siècle, parcours « Défendre et entretenir la liberté ». Huit séances, versions professeur, élève, dys et élève absent, spirale de Gorse, étude de la langue, préparation à l’EAF.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "1re · lycée général et technologique",
+      "levelLabel": "1re, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature",
@@ -3447,15 +3447,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-hamlet-ghosts-revenge-and-the-tragic",
-      "title": "English · 1re / Tle · Hamlet: Ghosts, Revenge and the Tragic",
-      "summary": "William Shakespeare, Hamlet, around 1600: What makes Hamlet a tragic hero? Five lessons (four in Bac pro) for Première and Terminale, and for Bac pro. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re / Tle : Hamlet: Ghosts, Revenge and the Tragic",
+      "summary": "William Shakespeare, Hamlet, around 1600: what makes Hamlet a tragic hero? A sequence for Première and Terminale, also offered in Bac pro. In Première it follows axis 3, 'Art and Power'; in Terminale, axis 3, 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3472,12 +3472,12 @@
     },
     {
       "id": "lp-anglais-1re-hamlet-ghosts-revenge-and-the-tragic",
-      "title": "English · 1re · Hamlet: Ghosts, Revenge and the Tragic",
-      "summary": "William Shakespeare, Hamlet, around 1600: What makes Hamlet a tragic hero? Version B for Bac pro, four lessons, level B1, with the Première and Terminale paths. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : Hamlet: Ghosts, Revenge and the Tragic",
+      "summary": "William Shakespeare, Hamlet, around 1600: what makes Hamlet a tragic hero? Version B for Bac pro, at B1 level, with the Première and Terminale paths.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, and general and technological pathway",
+      "levelLabel": "1re, bac pro, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3494,8 +3494,8 @@
     },
     {
       "id": "lg-anglais-2de-1re-tle-d-ou-nait-la-terreur",
-      "title": "English and French · 2de / 1re / Tle · Where Does Terror Begin?",
-      "summary": "A season of sequences: The Crucible, Macbeth, Le Horla and La Vénus d'Ille. One opening lesson, then three sequences, for the general and technological pathway and the vocational pathway. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English and French, 2de / 1re / Tle : Where Does Terror Begin?",
+      "summary": "A season of sequences: The Crucible, Macbeth, Le Horla and La Vénus d'Ille. After a shared opening, three sequences follow, for the general and technological pathway and the vocational pathway. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
@@ -3503,7 +3503,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "2de, 1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "2de, 1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3520,12 +3520,12 @@
     },
     {
       "id": "lp-anglais-1re-d-ou-nait-la-terreur",
-      "title": "English and French · 1re · Where Does Terror Begin?",
-      "summary": "A season of sequences: The Crucible, Macbeth, Le Horla and La Vénus d'Ille. One opening lesson, then three sequences, for the vocational pathway, with the general and technological paths. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English and French, 1re : Where Does Terror Begin?",
+      "summary": "A season of sequences: The Crucible, Macbeth, Le Horla and La Vénus d'Ille. After a shared opening, three sequences follow, for the vocational pathway, with the general and technological paths.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, CAP, and general and technological pathway",
+      "levelLabel": "1re, bac pro, CAP, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3542,8 +3542,8 @@
     },
     {
       "id": "lg-anglais-2de-1re-tle-a-christmas-carol-at-the-cinema",
-      "title": "English · 2de / 1re / Tle · A Christmas Carol at the Cinema: Scrooge (2026)",
-      "summary": "Charles Dickens, A Christmas Carol, 1843, and the film by Ti West, 2026. Five lessons and a cinema outing, for Seconde, Première and Terminale, and for the vocational pathway. In Seconde, axis 5 'Creating and Recreating'; in Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 2de / 1re / Tle : A Christmas Carol at the Cinema: Scrooge (2026)",
+      "summary": "Charles Dickens, A Christmas Carol, 1843, and the film by Ti West, 2026. A sequence and a cinema outing, for Seconde, Première and Terminale, and for the vocational pathway. In Seconde, axis 5 'Creating and Recreating'; in Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
@@ -3551,7 +3551,7 @@
         "1re",
         "tle"
       ],
-      "levelLabel": "2de, 1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "2de, 1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3568,12 +3568,12 @@
     },
     {
       "id": "lp-anglais-1re-a-christmas-carol-at-the-cinema",
-      "title": "English · 1re · A Christmas Carol at the Cinema: Scrooge (2026)",
-      "summary": "Charles Dickens, A Christmas Carol, 1843, and the film by Ti West, 2026. Five lessons and a cinema outing, for the vocational pathway, with the Seconde, Première and Terminale paths. In Seconde, axis 5 'Creating and Recreating'; in Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : A Christmas Carol at the Cinema: Scrooge (2026)",
+      "summary": "Charles Dickens, A Christmas Carol, 1843, and the film by Ti West, 2026. A sequence and a cinema outing, for the vocational pathway, with the Seconde, Première and Terminale paths. In Seconde, axis 5 'Creating and Recreating'; in Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, CAP, and general and technological pathway",
+      "levelLabel": "1re, bac pro, CAP, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3590,15 +3590,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-short-stories-twists-secrets-and-revenge",
-      "title": "English · 1re / Tle · Short Stories: Twists, Secrets and Revenge",
-      "summary": "Maupassant, O. Henry, Saki and Poe. Six lessons for Première and Terminale (three in Bac pro). In Première, axis 1 'Identities and Exchanges'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re / Tle : Short Stories: Twists, Secrets and Revenge",
+      "summary": "Maupassant, O. Henry, Saki and Poe. A sequence for Première and Terminale, with a shorter path in Bac pro. In Première, axis 1 'Identities and Exchanges'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3615,12 +3615,12 @@
     },
     {
       "id": "lp-anglais-1re-short-stories-twists-secrets-and-revenge",
-      "title": "English · 1re · Short Stories: Twists, Secrets and Revenge",
-      "summary": "Maupassant, O. Henry, Saki and Poe. Version B for Bac pro, three lessons (The Necklace, a comparison, The Gift of the Magi), with the Première and Terminale paths. In Première, axis 1 'Identities and Exchanges'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : Short Stories: Twists, Secrets and Revenge",
+      "summary": "Maupassant, O. Henry, Saki and Poe. Version B for Bac pro (The Necklace, a comparison, The Gift of the Magi), with the Première and Terminale paths. In Première, axis 1 'Identities and Exchanges'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, and general and technological pathway",
+      "levelLabel": "1re, bac pro, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3637,15 +3637,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-zombie-apocalypse-survival-choices",
-      "title": "English · 1re / Tle · Zombie Apocalypse: Survival Choices",
-      "summary": "A survival story, from Defoe to The Walking Dead. Five lessons for Première and Terminale, and for Bac pro. In Première, axis 4 'Scientific Innovation and Responsibility'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re / Tle : Zombie Apocalypse: Survival Choices",
+      "summary": "A survival story, from Defoe to The Walking Dead, for Première and Terminale, and for Bac pro. In Première, axis 4 'Scientific Innovation and Responsibility'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3662,12 +3662,12 @@
     },
     {
       "id": "lp-anglais-1re-zombie-apocalypse-survival-choices",
-      "title": "English · 1re · Zombie Apocalypse: Survival Choices",
-      "summary": "A survival story, from Defoe to The Walking Dead. Version B for Bac pro, five lessons, with the Première and Terminale paths. In Première, axis 4 'Scientific Innovation and Responsibility'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : Zombie Apocalypse: Survival Choices",
+      "summary": "A survival story, from Defoe to The Walking Dead. Version B for Bac pro, with the Première and Terminale paths. In Première, axis 4 'Scientific Innovation and Responsibility'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, and general and technological pathway",
+      "levelLabel": "1re, bac pro, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3684,15 +3684,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-the-crucible-fear-accusation-and-integrity",
-      "title": "English · 1re / Tle · The Crucible: Fear, Accusation and Integrity",
-      "summary": "Arthur Miller, The Crucible, 1953. Six lessons for Première and Terminale, and for Bac pro. In Première, axis 3 'Art and Power'; in Terminale, axis 1 'Private Space and Public Space'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re / Tle : The Crucible: Fear, Accusation and Integrity",
+      "summary": "Arthur Miller, The Crucible, 1953. A sequence for Première and Terminale, and for Bac pro. In Première, axis 3 'Art and Power'; in Terminale, axis 1 'Private Space and Public Space'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3709,12 +3709,12 @@
     },
     {
       "id": "lp-anglais-1re-the-crucible-fear-accusation-and-integrity",
-      "title": "English · 1re · The Crucible: Fear, Accusation and Integrity",
-      "summary": "Arthur Miller, The Crucible, 1953. Version B for Bac pro, six lessons, with the Première and Terminale paths. In Première, axis 3 'Art and Power'; in Terminale, axis 1 'Private Space and Public Space'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : The Crucible: Fear, Accusation and Integrity",
+      "summary": "Arthur Miller, The Crucible, 1953. Version B for Bac pro, with the Première and Terminale paths. In Première, axis 3 'Art and Power'; in Terminale, axis 1 'Private Space and Public Space'.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, and general and technological pathway",
+      "levelLabel": "1re, bac pro, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3731,15 +3731,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-macbeth-ambition-darkness-and-guilt",
-      "title": "English · 1re / Tle · Macbeth: Ambition, Darkness and Guilt",
-      "summary": "William Shakespeare, Macbeth, around 1606. Six lessons for Première and Terminale, and for Bac pro. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re / Tle : Macbeth: Ambition, Darkness and Guilt",
+      "summary": "William Shakespeare, Macbeth, around 1606. A sequence for Première and Terminale, and for Bac pro. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway, and Bac pro",
+      "levelLabel": "1re and Tle, general and technological pathway, and Bac pro",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3756,15 +3756,15 @@
     },
     {
       "id": "lg-anglais-1re-tle-curtain-up-entering-shakespeares-world",
-      "title": "English · 1re / Tle · Curtain Up: Entering Shakespeare's World",
-      "summary": "William Shakespeare in upper secondary school: a set that opens with an introduction to tragedy and the lesson Going further in Shakespeare's writing (Terminale), then links Hamlet (five lessons), Macbeth (six lessons) and Othello (Passing the Flame, Terminale LLCER), and ends with a study of the film Shakespeare in Love (John Madden, 1998), with a viewing guide. Première and Terminale. Student, teacher and dys versions, and the Gorse spiral.",
+      "title": "English, 1re / Tle : Curtain Up: Entering Shakespeare's World",
+      "summary": "William Shakespeare in upper secondary school: an introduction to tragedy and the lesson Going further in Shakespeare's writing (Terminale), then Hamlet, Macbeth and Othello (Passing the Flame, Terminale LLCER), and a study of the film Shakespeare in Love (John Madden, 1998), with a viewing guide.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "1re",
         "tle"
       ],
-      "levelLabel": "1re and Tle · general and technological pathway",
+      "levelLabel": "1re and Tle, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3781,14 +3781,14 @@
     },
     {
       "id": "lg-anglais-tle-going-further-in-shakespeares-writing",
-      "title": "English · Tle · Going further in Shakespeare's writing",
+      "title": "English, Tle : Going further in Shakespeare's writing",
       "summary": "Othello, Hamlet and Macbeth: a line that reveals a character, a line that leads to a decision, an event that moves the action forward. One lesson for Terminale, in the set Curtain Up: Entering Shakespeare's World, just after the introduction. Student version, teacher version with an answer key, dys version, the Gorse spiral, and downloads in pdf, docx and odt.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": [
         "tle"
       ],
-      "levelLabel": "Terminale · general and technological pathway",
+      "levelLabel": "Terminale, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -3804,12 +3804,12 @@
     },
     {
       "id": "lp-anglais-1re-macbeth-ambition-darkness-and-guilt",
-      "title": "English · 1re · Macbeth: Ambition, Darkness and Guilt",
-      "summary": "William Shakespeare, Macbeth, around 1606. Version B for Bac pro, six lessons, with the Première and Terminale paths. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'. Student, teacher and dys versions, a path for an absent student, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, 1re : Macbeth: Ambition, Darkness and Guilt",
+      "summary": "William Shakespeare, Macbeth, around 1606. Version B for Bac pro, with the Première and Terminale paths. In Première, axis 3 'Art and Power'; in Terminale, axis 3 'Fictions and Realities'.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, and general and technological pathway",
+      "levelLabel": "1re, bac pro, and general and technological pathway",
       "collection": "lp-anglais",
       "themes": [
         "litterature",
@@ -3826,12 +3826,12 @@
     },
     {
       "id": "lg-anglais-1re-who-gets-in-canada",
-      "title": "English · 1re · Who Gets In? Canada and the Promise of Welcome",
+      "title": "English, 1re : Who Gets In? Canada and the Promise of Welcome",
       "summary": "An English sequence for Première, axis 1 'Identities and Exchanges'. Focus: migration and welcome policies, the case of Canada. Seven lessons, a final task, and teacher, student, dys and absent-student versions.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway",
+      "levelLabel": "1re, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "identite",
@@ -3845,12 +3845,12 @@
     },
     {
       "id": "lg-anglais-1re-through-the-lens",
-      "title": "English · 1re · Through the Lens: Photos Power Tried to Silence (Dorothea Lange)",
+      "title": "English, 1re : Through the Lens: Photos Power Tried to Silence (Dorothea Lange)",
       "summary": "An English sequence for Première, axis 3 'Art and Power', from the work of Dorothea Lange. Teacher, student, dys and absent-student versions.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway",
+      "levelLabel": "1re, general and technological pathway",
       "collection": "lg-anglais",
       "themes": [
         "culture",
@@ -3864,12 +3864,12 @@
     },
     {
       "id": "lp-anglais-1re-how-us-elections-work",
-      "title": "English · 1re bac pro · How US Elections Work: from the Primaries to the Midterms",
+      "title": "English, 1re bac pro : How US Elections Work: from the Primaries to the Midterms",
       "summary": "An English sequence for Première bac pro, B1. Programme contexts: daily, personal, social and civic life. Theme: history, institutions, elections. Nine lessons, with teacher, student, dys and absent-student versions.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première bac pro · B1, with an entry level",
+      "levelLabel": "Première bac pro, B1, with an entry level",
       "collection": "lp-anglais",
       "themes": [
         "citoyennete",
@@ -3883,12 +3883,12 @@
     {
       "id": "lp-lettres-1re-alcools-apollinaire",
       "hubOrder": 1,
-      "title": "Lettres · Première professionnelle · Alcools, Apollinaire",
+      "title": "Lettres, Première professionnelle : Alcools, Apollinaire",
       "summary": "Séquence de français pour la Première bac pro, objet d’étude « Créer, fabriquer : l’invention et l’imaginaire », autour d’Alcools, Guillaume Apollinaire, 1913. Huit séances de 55 minutes, minutées sur 52 minutes, spirale de Gorse, versions professeur, élève, dys et élève absent, étude de la langue par paliers, trois évaluations.",
       "section": "lycee-pro",
       "subject": "lettres",
       "level": "1re",
-      "levelLabel": "Première professionnelle · lycée professionnel",
+      "levelLabel": "Première professionnelle, lycée professionnel",
       "collection": "lp-lettres",
       "themes": [
         "litterature",
@@ -3902,7 +3902,7 @@
     },
     {
       "id": "segpa-lettres-5e-voyager-en-poesie",
-      "title": "Français · 5e SEGPA · Voyager en poésie",
+      "title": "Français, 5e SEGPA : Voyager en poésie",
       "summary": "Du monde entier au cœur du monde : Gautier, Rimbaud, Richepin et Sindbad. Six leçons, évaluation, versions élève, prof, dys et élève absent, dossier en pdf, Word et LibreOffice.",
       "section": "segpa",
       "subject": "lettres",
@@ -3921,12 +3921,12 @@
     },
     {
       "id": "lg-anglais-1re-mary-shelley-the-modern-prometheus",
-      "title": "English · 1re · Mary Shelley: The Modern Prometheus",
-      "summary": "An English sequence for Première, B1+ to B2, axis 'Fictions and Realities'. Frankenstein, Dark Romanticism, six lessons, with student, teacher, dys and absent-student versions.",
+      "title": "English, 1re : Mary Shelley: The Modern Prometheus",
+      "summary": "An English sequence for Première, B1+ to B2, on the axis 'Fictions and Realities': Frankenstein and Dark Romanticism. The sequence is also offered in a dys version and in a version for an absent student.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway · B1+ to B2",
+      "levelLabel": "1re, general and technological pathway, B1+ to B2",
       "collection": "lg-anglais",
       "themes": [
         "culture",
@@ -3940,12 +3940,12 @@
     },
     {
       "id": "lp-anglais-women-at-work",
-      "title": "English · Bac pro · Women at Work",
+      "title": "English, Bac pro : Women at Work",
       "summary": "A hub of three English sequences on women at work: Hidden Figures, Same Job, Same Pay? and Call the Midwife.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "bacpro",
-      "levelLabel": "Bac pro B1 to B2 · C1",
+      "levelLabel": "Bac pro B1 to B2, C1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3959,7 +3959,7 @@
     },
     {
       "id": "lp-anglais-same-job-same-pay",
-      "title": "English · Terminale bac pro · Same Job, Same Pay?",
+      "title": "English, Terminale bac pro : Same Job, Same Pay?",
       "summary": "From Made in Dagenham to the Lionesses. An English sequence for Terminale bac pro, level B1, on equal pay and women at work.",
       "section": "lycee-pro",
       "subject": "anglais",
@@ -3978,12 +3978,12 @@
     },
     {
       "id": "lp-anglais-call-the-midwife",
-      "title": "English · Bac pro ASSP · Call the Midwife: Women at Work in Post-War London",
-      "summary": "Nurses and midwives in Poplar, from the Blitz to the NHS. English sequence, Bac pro ASSP · Première ST2S. With two vocabulary lessons: Nursing, Words of Care, and Women at Work in Post-War London.",
+      "title": "English, Bac pro ASSP : Call the Midwife: Women at Work in Post-War London",
+      "summary": "Nurses and midwives in Poplar, from the Blitz to the NHS. English sequence, Bac pro ASSP, Première ST2S. With two vocabulary lessons: Nursing, Words of Care, and Women at Work in Post-War London.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "bacpro",
-      "levelLabel": "Bac pro ASSP · Première ST2S",
+      "levelLabel": "Bac pro ASSP, Première ST2S",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -3997,12 +3997,12 @@
     },
     {
       "id": "lg-anglais-1re-st2s-call-the-midwife",
-      "title": "English · Première ST2S · Call the Midwife: Women at Work in Post-War London",
-      "summary": "Nurses and midwives in Poplar, from the Blitz to the NHS. English sequence, Bac pro ASSP · Première ST2S. With two vocabulary lessons: Nursing, Words of Care, and Women at Work in Post-War London.",
+      "title": "English, Première ST2S : Call the Midwife: Women at Work in Post-War London",
+      "summary": "Nurses and midwives in Poplar, from the Blitz to the NHS. English sequence, Bac pro ASSP, Première ST2S. With two vocabulary lessons: Nursing, Words of Care, and Women at Work in Post-War London.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "Première ST2S · Bac pro ASSP",
+      "levelLabel": "Première ST2S, Bac pro ASSP",
       "collection": "lg-anglais",
       "themes": [
         "travail",
@@ -4016,12 +4016,12 @@
     },
     {
       "id": "lg-anglais-1re-scotland-power-from-the-water",
-      "title": "English · 1re · Power from the Water: Scotland’s Energy, Yesterday and Tomorrow",
-      "summary": "An English sequence for Première, axis 4 'Scientific Innovation and Responsibility' (axis 5 in support), from Turner, The Falls of the Clyde. Six lessons, teacher, student, dys and absent-student versions, and the Gorse spiral.",
+      "title": "English, 1re : Power from the Water: Scotland’s Energy, Yesterday and Tomorrow",
+      "summary": "An English sequence for Première, axis 4 'Scientific Innovation and Responsibility' (axis 5 in support), from Turner, The Falls of the Clyde.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway, B1+",
+      "levelLabel": "1re, general and technological pathway, B1+",
       "collection": "lg-anglais",
       "themes": [
         "environnement",
@@ -4035,12 +4035,12 @@
     },
     {
       "id": "lg-anglais-1re-yosemite-who-is-nature-for",
-      "title": "English · 1re · Yosemite: Who Is Nature For?",
-      "summary": "An English sequence for Première, axis 5 'Humankind and Nature' (axis 2 in support), from Bierstadt, Looking Down Yosemite Valley. Six lessons, teacher, student, dys and absent-student versions, and the Gorse spiral.",
+      "title": "English, 1re : Yosemite: Who Is Nature For?",
+      "summary": "An English sequence for Première, axis 5 'Humankind and Nature' (axis 2 in support), from Bierstadt, Looking Down Yosemite Valley.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · general and technological pathway, B1+",
+      "levelLabel": "1re, general and technological pathway, B1+",
       "collection": "lg-anglais",
       "themes": [
         "environnement",
@@ -4054,12 +4054,12 @@
     },
     {
       "id": "lp-anglais-1re-safe-and-clean-at-work",
-      "title": "English · 1re · Health and Safety at Work",
-      "summary": "An English sequence for Première bac pro, B1, on working life: rules, safety and hygiene. Six lessons, a workplace role play, teacher, student, dys and absent-student versions, and the Gorse spiral.",
+      "title": "English, 1re : Health and Safety at Work",
+      "summary": "An English sequence for Première bac pro, B1, on working life: rules, safety and hygiene, with a workplace role play.",
       "section": "lycee-pro",
       "subject": "anglais",
       "level": "1re",
-      "levelLabel": "1re · bac pro, B1",
+      "levelLabel": "1re, bac pro, B1",
       "collection": "lp-anglais",
       "themes": [
         "travail",
@@ -4072,12 +4072,12 @@
     },
     {
       "id": "lg-anglais-tle-shakespeare-in-love-terminale",
-      "title": "English · Tle · Shakespeare in Love · Theatre Mirrored on Screen",
-      "summary": "Shakespeare in Love (John Madden, 1998): a short English sequence for Terminale, level B2, on Fictions and Realities and Art and Power. Three lessons of 50 minutes, assessment included, with Theatre and Power and Love in Shakespeare and in Rock. Student, teacher and dys versions, a version for absent students, the Gorse spiral, and downloads in pdf, docx and odt.",
+      "title": "English, Tle, Shakespeare in Love : Theatre Mirrored on Screen",
+      "summary": "Shakespeare in Love (John Madden, 1998): a short English sequence for Terminale, level B2, on Fictions and Realities and Art and Power, with Theatre and Power and Love in Shakespeare and in Rock.",
       "section": "lycee-general",
       "subject": "anglais",
       "level": "tle",
-      "levelLabel": "Terminale · B2",
+      "levelLabel": "Terminale, B2",
       "collection": "lg-anglais",
       "themes": [
         "litterature",
@@ -4094,7 +4094,7 @@
     },
     {
       "id": "meth-organisation-premiere-heure",
-      "title": "Méthodologie · Organisation : dès la première heure",
+      "title": "Méthodologie : Organisation : dès la première heure",
       "summary": "Cahier de brouillon, classeur à pochettes plastifiées perforées, trace écrite, code couleur aux Stabilo, PRONOTE et deux notes coefficient 2 : tout se met en place dès la première séance. Page à télécharger en pdf, docx et odt.",
       "section": "methodologie",
       "subject": "transversal",
@@ -4110,12 +4110,12 @@
     },
     {
       "id": "lg-lettres-2de-ils-vecurent-malheureux",
-      "title": "Lettres · 2de · Ils vécurent malheureux et eurent beaucoup de dettes",
+      "title": "Lettres, 2de : Ils vécurent malheureux et eurent beaucoup de dettes",
       "summary": "Dernière séquence du Grand Tour : le XIXe siècle retourne les contes de fées (Maupassant, Flaubert, Zola, Balzac, Dumas fils). Six leçons, la spirale de Gorse, des brouillons de classe, une évaluation.",
       "section": "lycee-general",
       "subject": "lettres",
       "level": "2de",
-      "levelLabel": "Seconde · lycée général et technologique",
+      "levelLabel": "Seconde, lycée général et technologique",
       "collection": "lg-lettres",
       "themes": [
         "litterature"

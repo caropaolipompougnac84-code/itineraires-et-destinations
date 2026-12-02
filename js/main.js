@@ -85,7 +85,7 @@
     const themes = (r.themes || [])
       .map((id) => `<li class="theme">${escapeHtml(themeLabel(themesCatalog, id, r.subject === "anglais"))}</li>`)
       .join("");
-    const level = r.levelLabel || levelsOf(r).join(" · ") || "";
+    const level = r.levelLabel || levelsOf(r).join(", ") || "";
     const hasUrl = r.url && r.url !== "#";
     const img = r.image
       ? `<img class="work-thumb" src="${escapeAttr(prefix + r.image)}" alt="" />`

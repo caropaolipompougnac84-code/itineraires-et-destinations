@@ -237,8 +237,8 @@ def grids(criteria, slug):
         "<p class=\"notice\">Une chose à retravailler : _______________________________</p></div>"
         '<p class="dl-label">Grille élève, à imprimer ou à photocopier :</p>'
         f'<p class="dl fiche-dl"><a href="{BASE}/downloads/{slug}-grille-eleve.pdf">PDF</a>'
-        f'<a class="sec" href="{BASE}/downloads/{slug}-grille-eleve.docx">Word</a>'
-        f'<a class="sec" href="{BASE}/downloads/{slug}-grille-eleve.odt">LibreOffice</a></p>'
+        f''
+        f'</p>'
     )
     return prof + eleve
 
@@ -274,10 +274,10 @@ def figure(src, alt, caption, credit):
         f'<figcaption class="caption">{caption}<br><span class="credit">{credit}</span></figcaption></figure>'
     )
 
-def dl_eleve(slug, label="Fiche élève, à imprimer ou à photocopier (PDF, Word, LibreOffice) :"):
+def dl_eleve(slug, label="Fiche élève, à imprimer ou à photocopier (PDF) :"):
     return (
         f'<p class="dl-label">{label}</p>'
         f'<p class="dl fiche-dl"><a href="{BASE}/downloads/{slug}-fiche-eleve.pdf">PDF</a>'
-        f'<a class="sec" href="{BASE}/downloads/{slug}-fiche-eleve.docx">Word</a>'
-        f'<a class="sec" href="{BASE}/downloads/{slug}-fiche-eleve.odt">LibreOffice</a></p>'
+        f''
+        f'</p>'
     )

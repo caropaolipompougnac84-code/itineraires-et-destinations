@@ -260,8 +260,8 @@ def build_index():
 <p class="voices-modulaire">Chaque vidéo et sa fiche s’utilisent seules ou ensemble, dans l’ordre que vous choisissez, selon votre classe.</p>
 <p class="voices-dl">
 <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">Fiches élèves (PDF)</a>
-<a class="sec" href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>
+
+
 </p>
 <article class="voice-card" id="voice-sam">
 <h3>Sam. A café supervisor in Melbourne</h3>
@@ -273,7 +273,7 @@ Cette vidéo peut être téléchargée ici : <a href="{BASE}/videos/sam.mp4">Sam
 <summary>Afficher le script</summary>
 <p class="script">G'day, I'm Sam. I run the morning shift at a café in Melbourne. If you apply, I'll ask about your experience, your Working Holiday visa, and your availability. Casual work includes casual loading, instead of paid leave. Ask which award applies, what the weekend rates are, and whether this role needs a Victorian RSA.</p>
 </details>
-<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>.</p>
+<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a>.</p>
 </article>
 <article class="voice-card" id="voice-malik">
 <h3>Malik. A hostel receptionist in Sydney</h3>
@@ -285,7 +285,7 @@ Cette vidéo peut être téléchargée ici : <a href="{BASE}/videos/malik.mp4">M
 <summary>Afficher le script</summary>
 <p class="script">Hi, how's it going? I'm Malik, and I work on reception at a hostel near Central Station. Book one or two weeks first, then look for a longer place. In your first days, do the Big Four: a local SIM or eSIM, a bank account, your TFN on the official ATO page, and private insurance. If you're unsure at the airport, ask an officer.</p>
 </details>
-<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>.</p>
+<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a>.</p>
 </article>
 <article class="voice-card" id="voice-jordan">
 <h3>Jordan. A packing-shed supervisor near Mildura</h3>
@@ -297,7 +297,7 @@ Cette vidéo peut être téléchargée ici : <a href="{BASE}/videos/jordan.mp4">
 <summary>Afficher le script</summary>
 <p class="script">Hello, I'm Jordan. I supervise packing here near Mildura. If you want this work to count as specified work, check first. Not every farm job, location or day automatically qualifies for a second visa. The usual rule is three months, normally at least 88 calendar days of eligible full-time-equivalent work. Keep your payslips, and check the industry, the postcode and the official counting rules before you accept a job.</p>
 </details>
-<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>.</p>
+<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a>.</p>
 </article>
 <article class="voice-card" id="voice-elena">
 <h3>Elena. A neighbour at a patrolled beach in Sydney</h3>
@@ -309,15 +309,15 @@ Cette vidéo peut être téléchargée ici : <a href="{BASE}/videos/elena.mp4">E
 <summary>Afficher le script</summary>
 <p class="script">G'day, I'm Elena. Put on your sunnies and some sunscreen, and swim between the red and yellow flags. Follow the lifeguards, and check the local warnings, because conditions change. On Saturday arvo, some of my mates are organising a barbie in the park. You're welcome to come, and to bring something to share. How's it going so far?</p>
 </details>
-<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a> · <a href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>.</p>
+<p class="downloads">Fiche élève : <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a>.</p>
 </article>
 <aside class="voices-teacher">
 <h3>Pour le professeur</h3>
 <p>Le corrigé se télécharge à part, il n’est pas sur la fiche élève.</p>
 <p class="voices-dl">
 <a href="{BASE}/downloads/corriges-australian-voices.pdf">Corrigé (PDF)</a>
-<a class="sec" href="{BASE}/downloads/corriges-australian-voices.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/corriges-australian-voices.odt">LibreOffice</a>
+
+
 </p>
 </aside>
 </section>
@@ -1014,8 +1014,8 @@ def build_teacher():
 ''')}
 <p class="dl">
 <a href="{BASE}/downloads/heading-off-to-australia-corriges.pdf">Corrigés (PDF)</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-corriges.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-corriges.odt">LibreOffice</a>
+
+
 </p>
 '''
     page("teacher/index.html", f"{TITLE} · Corrigés",
@@ -1026,208 +1026,208 @@ def build_downloads():
     body = f'''
 <p class="kicker">Documents</p>
 <h1>Téléchargements</h1>
-<p>Trois formats pour chaque fichier : PDF, Word et LibreOffice. Présentation professeur en 16 points. Les fiches de séance sont en gros caractères, format A4, à photocopier.</p>
+<p>Chaque fichier est en PDF. Présentation professeur en 16 points. Les fiches de séance sont en gros caractères, format A4, à photocopier.</p>
 {slang_card_html()}
 <div class="grid">
 <article class="card"><h3>Séance 1 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s1-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s1-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s1-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s1-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s1-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s1-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 2 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s2-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s2-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s2-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s2-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s2-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s2-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 3 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s3-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s3-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s3-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s3-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s3-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s3-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 4 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s4-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s4-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s4-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s4-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s4-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s4-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 5 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s5-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s5-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s5-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s5-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s5-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s5-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 6 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s6-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s6-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s6-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s6-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s6-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s6-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 7 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s7-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s7-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s7-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s7-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s7-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s7-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 8 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s8-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s8-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s8-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s8-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s8-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s8-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 9 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s9-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s9-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s9-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s9-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s9-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s9-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 10 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s10-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s10-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s10-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s10-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s10-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s10-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 11 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s11-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s11-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s11-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s11-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s11-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s11-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 12 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s12-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s12-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s12-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s12-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s12-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s12-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Séance 13 · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/s13-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s13-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s13-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/s13-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/s13-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/s13-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Évaluation · fiche élève</h3>
 <p class="dl">
 <a href="{BASE}/downloads/assessment-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/assessment-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/assessment-fiche-eleve.odt">LibreOffice</a>
+
+
 </p>
 <p>Grille élève</p>
 <p class="dl">
 <a href="{BASE}/downloads/assessment-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/assessment-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/assessment-grille-eleve.odt">LibreOffice</a>
+
+
 </p></article>
 
 <article class="card"><h3>Présentation pour les collègues</h3>
 <p class="dl">
 <a href="{BASE}/downloads/presentation-heading-off-to-australia.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/presentation-heading-off-to-australia.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/presentation-heading-off-to-australia.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Fiches élèves</h3>
 <p class="dl">
 <a href="{BASE}/downloads/heading-off-to-australia-fiches-eleves.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-fiches-eleves.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-fiches-eleves.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Corrigés et grilles</h3>
 <p class="dl">
 <a href="{BASE}/downloads/heading-off-to-australia-corriges.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-corriges.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/heading-off-to-australia-corriges.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Listening: Australian voices · fiches élèves</h3>
 <p class="voices-chip">Terminale bac pro (LVA : B1+) · Première générale et technologique (B1 possible)</p>
 <p class="dl">
 <a href="{BASE}/downloads/fiches-eleves-australian-voices.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/fiches-eleves-australian-voices.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/fiches-eleves-australian-voices.odt">LibreOffice</a>
+
+
 </p></article>
 <article class="card"><h3>Listening: Australian voices · corrigé (professeur)</h3>
 <p class="dl">
 <a href="{BASE}/downloads/corriges-australian-voices.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/corriges-australian-voices.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/corriges-australian-voices.odt">LibreOffice</a>
+
+
 </p></article>
 </div>
 <p><a href="{BASE}/annexe/">Ancienne version en annexe</a></p>

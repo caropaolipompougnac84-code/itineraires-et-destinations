@@ -243,11 +243,11 @@ def methode():
 <p class="dl-label">Fiches à imprimer :</p>
 <p class="dl fiche-dl">
 <a href="{BASE}/downloads/savoir-prendre-une-correction.pdf">Méthode PDF</a>
-<a class="sec" href="{BASE}/downloads/savoir-prendre-une-correction.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/savoir-prendre-une-correction.odt">LibreOffice</a>
+
+
 <a href="{BASE}/downloads/fiche-autocorrection.pdf">Autocorrection PDF</a>
-<a class="sec" href="{BASE}/downloads/fiche-autocorrection.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/fiche-autocorrection.odt">LibreOffice</a>
+
+
 </p>
 {VIE_NOTE}
 '''
@@ -289,31 +289,31 @@ def downloads_page():
         blocks.append(f'''<div class="card"><h3>{title}</h3>
 <p class="dl-label">Fiche élève</p>
 <p class="dl"><a href="{BASE}/downloads/{slug}-fiche-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/{slug}-fiche-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/{slug}-fiche-eleve.odt">LibreOffice</a></p>
+
+</p>
 <p class="dl-label">Grille élève</p>
 <p class="dl"><a href="{BASE}/downloads/{slug}-grille-eleve.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/{slug}-grille-eleve.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/{slug}-grille-eleve.odt">LibreOffice</a></p>
+
+</p>
 </div>''')
     inner = f'''
 <p class="kicker">Documents</p>
 <h1>Fiches et grilles à télécharger</h1>
-<p>Chaque séance a une fiche élève et une grille, en PDF, Word et LibreOffice. Une activité par page, des consignes courtes, de la place pour écrire. Grandes lettres, pour être lues facilement au tableau ou sur papier.</p>
+<p>Chaque séance a une fiche élève et une grille, en PDF. Une activité par page, des consignes courtes, de la place pour écrire. Grandes lettres, pour être lues facilement au tableau ou sur papier.</p>
 <p class="dl-label">Méthode et autocorrection, à réutiliser toute la séquence</p>
 <p class="dl">
 <a href="{BASE}/downloads/savoir-prendre-une-correction.pdf">Méthode PDF</a>
-<a class="sec" href="{BASE}/downloads/savoir-prendre-une-correction.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/savoir-prendre-une-correction.odt">LibreOffice</a>
+
+
 <a href="{BASE}/downloads/fiche-autocorrection.pdf">Autocorrection PDF</a>
-<a class="sec" href="{BASE}/downloads/fiche-autocorrection.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/fiche-autocorrection.odt">LibreOffice</a>
+
+
 </p>
 <p class="dl-label">Fiche professeur de la séquence</p>
 <p class="dl">
 <a href="{BASE}/downloads/fiche-prof-sequence.pdf">PDF</a>
-<a class="sec" href="{BASE}/downloads/fiche-prof-sequence.docx">Word</a>
-<a class="sec" href="{BASE}/downloads/fiche-prof-sequence.odt">LibreOffice</a>
+
+
 </p>
 <div class="grid">
 {''.join(blocks)}
@@ -321,7 +321,7 @@ def downloads_page():
 '''
     html = wrap(
         f"{TITLE} · Documents",
-        "Fiches élèves, grilles, méthode de correction et fiche professeur, en PDF, Word et LibreOffice.",
+        "Fiches élèves, grilles, méthode de correction et fiche professeur, en PDF.",
         f"{BASE}/downloads/",
         "downloads/",
         inner,

@@ -291,8 +291,8 @@ def slang_card_html():
         '<p class="notice">Teacher\'s choice: feel free to leave out any item. Nothing here is compulsory.</p>'
         '<p class="dl">'
         f'<a href="{BASE}/aussie-slang/aussie-slang-guide.pdf">PDF</a>'
-        f'<a class="sec" href="{BASE}/aussie-slang/aussie-slang-guide.docx">Word</a>'
-        f'<a class="sec" href="{BASE}/aussie-slang/aussie-slang-guide.odt">LibreOffice</a>'
+        f''
+        f''
         "</p></article>\n"
     )
 
@@ -317,8 +317,8 @@ def _downloads(slug, kind):
     return (
         '<p class="dl fiche-dl">'
         f'<a href="{BASE}/downloads/{stem}.pdf">PDF</a>'
-        f'<a class="sec" href="{BASE}/downloads/{stem}.docx">Word</a>'
-        f'<a class="sec" href="{BASE}/downloads/{stem}.odt">LibreOffice</a>'
+        f''
+        f''
         "</p>"
     )
 
@@ -407,7 +407,7 @@ def wrap_lesson(body, slug):
     panels = {
         "eleves": (
             '<h2 id="titre-eleves">Élèves</h2>'
-            '<p class="dl-label">Fiche élève, à imprimer ou à photocopier (PDF, Word, LibreOffice) :</p>'
+            '<p class="dl-label">Fiche élève, à imprimer ou à photocopier (PDF) :</p>'
             + _downloads(slug, "fiche")
             + leftover_eleves
             + stud

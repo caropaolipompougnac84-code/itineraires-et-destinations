@@ -100,3 +100,5 @@ Illustrations 4e et 3e (domaine public), d'après les crédits des cartes :
 - spirale-a-la-redaction.jpg : Bernardo Bellotto, Le Neumarkt de Dresde vu depuis le Judenhof, vers 1748-1749, Gemäldegalerie Alte Meister, Dresde. Domaine public. (Tableau d'ouverture de la sequence (og).)
 - varier-l-auteur.jpg : Antonello da Messina, Saint Jérôme dans son étude, vers 1475, The National Gallery, Londres. Domaine public, Wikimedia Commons. (Tableau d'ouverture de la sequence (og).)
 - fetes-monde-anglophone.jpg : Jean Leon Gerome Ferris, The First Thanksgiving, 1621. Public domain, via Wikimedia Commons. Image used in the sequence Festivals and cultural events. (Tableau du domaine public utilise dans la sequence; og.png du site introuvable, code 404.)
+- a-wedding-in-scotland.jpg : Photo: Diliff (David Iliff), Eilean Donan Castle, 6 January 2011, CC BY-SA 3.0, Wikimedia Commons.
+- london-global-metropolis.jpg : Claude Monet, The Thames below Westminster, vers 1871, National Gallery, Londres. Domaine public, Wikimedia Commons.

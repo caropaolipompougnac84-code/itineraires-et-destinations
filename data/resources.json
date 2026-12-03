@@ -418,7 +418,9 @@
         "oral"
       ],
       "url": "https://itineraires-destinations.fr/quiz-metiers/",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "image": "quiz-metiers.jpg",
+      "credit": "Joseph Wright of Derby, The Blacksmith's Shop, 1771. Public domain, via Wikimedia Commons."
     },
     {
       "id": "cfa-anglais-trades-in-english",
@@ -538,7 +540,9 @@
         "oral"
       ],
       "url": "https://itineraires-destinations.fr/quiz-metiers/",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "image": "quiz-metiers.jpg",
+      "credit": "Joseph Wright of Derby, The Blacksmith's Shop, 1771. Public domain, via Wikimedia Commons."
     },
     {
       "id": "segpa-anglais-trades-in-english",
@@ -774,8 +778,8 @@
       ],
       "url": "https://itineraires-destinations.fr/hlp-je-est-un-autre/",
       "date": "2026-11-12",
-      "image": "hlp-je-est-un-autre.jpg",
-      "credit": "Gustave Courbet, Le Désespéré, vers 1843-1845, collection particulière, domaine public."
+      "image": "je-est-un-autre.jpg",
+      "credit": "Gustave Courbet, Le Désespéré, vers 1843-1845, collection particuliere. Domaine public."
     },
     {
       "id": "lg-anglais-2de-adrian-mole",
@@ -819,7 +823,7 @@
       "date": "2026-11-11",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120774223490243&set=a.122104658121490243",
       "image": "passing-the-flame.jpg",
-      "credit": "Théodore Chassériau, Othello and Desdemona in Venice (Othello et Desdémone à Venise), 1849-1850, oil on wood, Musée du Louvre, Paris, RF 3897. Public domain."
+      "credit": "Théodore Chassériau, Othello et Desdémone à Venise, 1849-1850, oil on wood, Musee du Louvre, Paris, RF 3897. Public domain."
     },
     {
       "id": "lp-anglais-american-superheroes",
@@ -859,7 +863,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/francais/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "preparer-examens-francais.jpg",
+      "credit": "Albert Anker, Garçon écrivant (Schreibender Knabe), 1883, huile sur toile. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-preparer-examens-anglais",
@@ -875,7 +881,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/anglais/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "exam-skills-anglais.jpg",
+      "credit": "The public library, King's Lynn. Photo: Oxyman. CC BY 2.5, Wikimedia Commons."
     },
     {
       "id": "lycee-general-anglais-preparer-examens-anglais",
@@ -891,7 +899,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/anglais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "exam-skills-anglais.jpg",
+      "credit": "The public library, King's Lynn. Photo: Oxyman. CC BY 2.5, Wikimedia Commons."
     },
     {
       "id": "lycee-pro-anglais-preparer-examens-anglais",
@@ -907,7 +917,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/anglais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "exam-skills-anglais.jpg",
+      "credit": "The public library, King's Lynn. Photo: Oxyman. CC BY 2.5, Wikimedia Commons."
     },
     {
       "id": "cfa-anglais-preparer-examens-anglais",
@@ -923,7 +935,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/anglais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "exam-skills-anglais.jpg",
+      "credit": "The public library, King's Lynn. Photo: Oxyman. CC BY 2.5, Wikimedia Commons."
     },
     {
       "id": "segpa-anglais-preparer-examens-anglais",
@@ -939,7 +953,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/anglais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "exam-skills-anglais.jpg",
+      "credit": "The public library, King's Lynn. Photo: Oxyman. CC BY 2.5, Wikimedia Commons."
     },
     {
       "id": "lycee-general-lettres-preparer-examens-francais",
@@ -955,7 +971,9 @@
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/francais/",
       "date": "2026-11-11",
       "hideInNouveautes": true,
-      "collection": "lg-lettres"
+      "collection": "lg-lettres",
+      "image": "preparer-examens-francais.jpg",
+      "credit": "Albert Anker, Garcon ecrivant (Schreibender Knabe), 1883, huile sur toile. Domaine public, Wikimedia Commons."
     },
     {
       "id": "lycee-pro-lettres-preparer-examens-francais",
@@ -971,7 +989,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/francais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "preparer-examens-francais.jpg",
+      "credit": "Albert Anker, Garcon ecrivant (Schreibender Knabe), 1883, huile sur toile. Domaine public, Wikimedia Commons."
     },
     {
       "id": "cfa-lettres-preparer-examens-francais",
@@ -987,7 +1007,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/francais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "preparer-examens-francais.jpg",
+      "credit": "Albert Anker, Garcon ecrivant (Schreibender Knabe), 1883, huile sur toile. Domaine public, Wikimedia Commons."
     },
     {
       "id": "segpa-lettres-preparer-examens-francais",
@@ -1003,7 +1025,9 @@
       ],
       "url": "https://itineraires-destinations.fr/preparer-aux-examens/francais/",
       "date": "2026-11-11",
-      "hideInNouveautes": true
+      "hideInNouveautes": true,
+      "image": "preparer-examens-francais.jpg",
+      "credit": "Albert Anker, Garcon ecrivant (Schreibender Knabe), 1883, huile sur toile. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-oral-du-bac",
@@ -1020,7 +1044,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/oral-du-bac/",
-      "date": "2026-11-12"
+      "date": "2026-11-12",
+      "image": "oral-du-bac.jpg",
+      "credit": "Henri de Toulouse-Lautrec, Un examen à la faculté de médecine de Paris, 1901, musée Toulouse-Lautrec, Albi. Domaine public. Photographie: Didier Descouens, Wikimedia Commons, domaine public."
     },
     {
       "id": "meth-dissertation-et-essai",
@@ -1037,7 +1063,9 @@
       ],
       "url": "https://itineraires-destinations.fr/dissertation-et-essai/",
       "date": "2026-11-11",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "dissertation-et-essai.jpg",
+      "credit": "George Henry Adcock, d'après Robert William Buss, Examination of the Students of the University of Durham, octobre 1842, bibliotheque Cosin, Durham. Domaine public."
     },
     {
       "id": "lg-anglais-tle-hijacking-the-grid",
@@ -1054,7 +1082,9 @@
       ],
       "url": "https://itineraires-destinations.fr/hijacking-the-grid/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aLZQdB1Lco9LjvTrqLNtoUQ4J4FUSgM6yawBJ8jfqe4NnWXJz7WkgTHj3cThSwqyl&id=61594707303557"
+      "facebookUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aLZQdB1Lco9LjvTrqLNtoUQ4J4FUSgM6yawBJ8jfqe4NnWXJz7WkgTHj3cThSwqyl&id=61594707303557",
+      "image": "hijacking-the-grid.jpg",
+      "credit": "Childe Hassam, Allies Day, May 1917, oil on canvas, National Gallery of Art, Washington, D.C. Public domain (CC0)."
     },
     {
       "id": "lg-anglais-ecrit-writing-an-essay",
@@ -1071,7 +1101,9 @@
       ],
       "url": "https://itineraires-destinations.fr/writing-an-essay/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120812725490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120812725490243&set=a.122104658121490243",
+      "image": "writing-an-essay.jpg",
+      "credit": "Albert Anker, Appliquée (Fleissig), 1886, oil on canvas. Public domain."
     },
     {
       "id": "lg-anglais-capital-trap",
@@ -1091,7 +1123,8 @@
       ],
       "url": "https://itineraires-destinations.fr/the-capital-trap/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120794581490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120794581490243&set=a.122104658121490243",
+      "image": "the-capital-trap.jpg"
     },
     {
       "id": "lg-anglais-biggest-city-capital",
@@ -1108,7 +1141,9 @@
       ],
       "url": "https://itineraires-destinations.fr/is-the-biggest-city-always-the-capital/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120759433490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120759433490243&set=a.122104658121490243",
+      "image": "biggest-city-capital.jpg",
+      "credit": "West front of the United States Capitol. Watercolour by John Rubens Smith, 1831. Library of Congress / Wikimedia Commons. Public domain."
     },
     {
       "id": "lg-anglais-licence-to-learn",
@@ -1127,7 +1162,9 @@
         "culture"
       ],
       "url": "https://itineraires-destinations.fr/licence-to-learn/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "licence-to-learn.jpg",
+      "credit": "Juliet Stockton, Bond... James Bond (Sean Connery), acrylic on canvas, 50 x 50 cm. © Juliet Stockton, reproduced with the artist's permission. Cover of the sequence."
     },
     {
       "id": "lg-anglais-a-life-in-roles",
@@ -1144,7 +1181,9 @@
         "culture"
       ],
       "url": "https://itineraires-destinations.fr/licence-to-learn/a-life-in-roles/",
-      "date": "2026-11-18"
+      "date": "2026-11-18",
+      "image": "a-life-in-roles.jpg",
+      "credit": "Robert Pattinson Pop Art Portrait, almufarridun, Displate. Print bought by Madame Carole Paoli Pompougnac; permission requested from the artist. Cover of the sequence (web page only)."
     },
     {
       "id": "lg-anglais-verdict-of-the-people",
@@ -1161,7 +1200,9 @@
       ],
       "url": "https://itineraires-destinations.fr/the-verdict-of-the-people/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120579355490243&set=a.122119039767490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120579355490243&set=a.122119039767490243",
+      "image": "verdict-of-the-people.jpg",
+      "credit": "George Caleb Bingham, The Verdict of the People, 1854-1855, oil on canvas, Saint Louis Art Museum. Public domain."
     },
     {
       "id": "lg-anglais-portrait-queen",
@@ -1177,7 +1218,9 @@
       ],
       "url": "https://itineraires-destinations.fr/portrait-of-a-queen/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120578791490243&set=a.122119039767490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120578791490243&set=a.122119039767490243",
+      "image": "the-queen-who-had-to-be-seen.jpg",
+      "credit": "Unknown English artist, Elizabeth I (The Armada Portrait), about 1588, oil on panel, Royal Museums Greenwich, Queen's House, London. Public domain."
     },
     {
       "id": "lg-anglais-1re-tle-king-reigns",
@@ -1194,7 +1237,8 @@
       ],
       "url": "https://itineraires-destinations.fr/the-king-reigns/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120571201490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120571201490243&set=a.122104658121490243",
+      "image": "the-king-reigns-parliament-rules.jpg"
     },
     {
       "id": "lg-anglais-tle-who-rules-britain",
@@ -1212,7 +1256,9 @@
         "ecrit"
       ],
       "url": "https://itineraires-destinations.fr/who-rules-britain/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "who-rules-britain.jpg",
+      "credit": "Magna Carta, 1215, one of the four surviving exemplars. British Library, Cotton MS Augustus II.106. Public domain, Wikimedia Commons."
     },
     {
       "id": "lg-anglais-1re-painting-power",
@@ -1247,7 +1293,9 @@
       ],
       "url": "https://itineraires-destinations.fr/whose-land-whose-water/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121737523490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121737523490243&set=a.122104658121490243",
+      "image": "whose-land-whose-water.jpg",
+      "credit": "Photo: Tobias Alt (Tobi 87), July 2005, Peyto Lake, Banff National Park, Alberta. CC BY-SA 4.0, Wikimedia Commons."
     },
     {
       "id": "anglais-day-in-london",
@@ -1268,7 +1316,9 @@
       "url": "https://itineraires-destinations.fr/a-day-in-london/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120579019490243&set=a.122119039767490243",
-      "group": "voyage-culture"
+      "group": "voyage-culture",
+      "image": "a-day-in-london.jpg",
+      "credit": "The setting of the sequence: Westminster, the London Eye, Tower Bridge and Covent Garden. Photos: Christian David (CC BY-SA 4.0), Bob Collowan (CC BY-SA 3.0), Diego Delso (CC BY-SA 4.0), Emnamizouni (CC BY-SA 4.0), via Wikimedia Commons."
     },
     {
       "id": "anglais-getting-around-london",
@@ -1289,7 +1339,9 @@
       "url": "https://itineraires-destinations.fr/getting-around-london/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120575731490243&set=a.122104658121490243",
-      "group": "voyage-culture"
+      "group": "voyage-culture",
+      "image": "british-transport.jpg",
+      "credit": "Baker Street station on the Metropolitan Railway, around 1863. Unknown artist. Public domain, Wikimedia Commons."
     },
     {
       "id": "lg-lettres-1re-rimbaud-cahier-douai",
@@ -1305,7 +1357,9 @@
       ],
       "url": "https://itineraires-destinations.fr/cahier-de-douai/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121235155490243&set=a.122119041117490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121235155490243&set=a.122119041117490243",
+      "image": "cahier-de-douai.jpg",
+      "credit": "Henri Fantin-Latour, Un coin de table, 1872, musée d'Orsay. Domaine public."
     },
     {
       "id": "lg-lettres-1re-oral-du-bac",
@@ -1321,7 +1375,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/oral-du-bac/",
-      "date": "2026-11-12"
+      "date": "2026-11-12",
+      "image": "oral-du-bac.jpg",
+      "credit": "Henri de Toulouse-Lautrec, Un examen à la faculté de médecine de Paris, 1901, musée Toulouse-Lautrec, Albi. Domaine public. Photographie: Didier Descouens, Wikimedia Commons, domaine public."
     },
     {
       "id": "lg-lettres-1re-dissertation-essai",
@@ -1337,7 +1393,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/dissertation-et-essai/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "dissertation-et-essai.jpg",
+      "credit": "George Henry Adcock, d'après Robert William Buss, Examination of the Students of the University of Durham, octobre 1842, bibliotheque Cosin, Durham. Domaine public."
     },
     {
       "id": "lg-lettres-enjolras-barricade",
@@ -1354,7 +1412,9 @@
       ],
       "url": "https://oral-miserables-enjolras.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778753490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778753490243&set=a.122104658121490243",
+      "image": "enjolras.jpg",
+      "credit": "Eugène Delacroix, La Liberté guidant le peuple, 1830, musée du Louvre, Paris. Domaine public."
     },
     {
       "id": "lg-lettres-1re-quatrieme-pouvoir",
@@ -1371,7 +1431,9 @@
       ],
       "url": "https://quatrieme-pouvoir-1re-generale.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120766351490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120766351490243&set=a.122104658121490243",
+      "image": "quatrieme-pouvoir.jpg",
+      "credit": "Jean-Jacques-François Le Barbier, Déclaration des droits de l'homme et du citoyen, vers 1789, musée Carnavalet. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "lg-lettres-1re-boule-de-suif",
@@ -1387,7 +1449,9 @@
       ],
       "url": "https://boule-de-suif-1re-generale.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120765985490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120765985490243&set=a.122104658121490243",
+      "image": "boule-de-suif.jpg",
+      "credit": "Pierre-Georges Jeanniot (1848-1934), illustration pour Boule de Suif, Paris, Ollendorff, 1902. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "lg-lettres-1re-ponge-perec",
@@ -1413,7 +1477,9 @@
           "url": null,
           "note": "à paraître"
         }
-      ]
+      ],
+      "image": "perec-et-ponge.jpg",
+      "credit": "Francis Ponge, photographie de Fernand Michaud, 1983. Domaine public, Wikimedia Commons."
     },
     {
       "id": "lg-lettres-1re-gracq",
@@ -1490,7 +1556,9 @@
       ],
       "url": "https://sommaire-ressources.netlify.app/francais.html",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120532411490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120532411490243&set=a.122104658121490243",
+      "image": "s-approprier-des-textes.jpg",
+      "credit": "Jean-Honoré Fragonard, A Young Girl Reading, vers 1769, National Gallery of Art, Washington. Domaine public."
     },
     {
       "id": "lg-option-jeu-amoureux-theatre",
@@ -1507,7 +1575,9 @@
       ],
       "url": "https://jeu-amoureux-theatre-terminale.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120821347490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120821347490243&set=a.122104658121490243",
+      "image": "jeu-amoureux.jpg",
+      "credit": "Jean-Honoré Fragonard, Les Hasards heureux de l'escarpolette, 1767-1768, Wallace Collection, Londres. Domaine public."
     },
     {
       "id": "lg-option-deux-deesses",
@@ -1527,7 +1597,7 @@
       "date": "2026-11-12",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120765163490243&set=a.122104658121490243",
       "image": "deux-deesses.jpg",
-      "credit": "Andy Warhol, Marilyn, affiche de l'exposition Warhol, Tate Gallery, 1971, © The Andy Warhol Foundation for the Visual Arts / ADAGP, reproduction en attente d'autorisation."
+      "credit": "La galerie Vivienne à Paris. Photo: Isabelle Chemin. CC BY-SA 4.0, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-cap-coiffure",
@@ -1544,7 +1614,9 @@
       ],
       "url": "https://itineraires-destinations.fr/cap-coiffure/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811471490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811471490243&set=a.122104658121490243",
+      "image": "cap-coiffure.jpg",
+      "credit": "A hair salon. Photo: 克年 三沢. CC BY 2.0, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-cap-exam-toolkit",
@@ -1560,7 +1632,9 @@
         "travail"
       ],
       "url": "https://itineraires-destinations.fr/exam-toolkit-cap-capa/",
-      "date": "2026-11-10"
+      "date": "2026-11-10",
+      "image": "exam-toolkit-my-working-day.jpg",
+      "credit": "The King's Library, British Library. Photo: Mike Peel (www.mikepeel.net). CC BY-SA 4.0, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-bacpro-english",
@@ -1576,7 +1650,9 @@
       ],
       "url": "https://sommaire-ressources.netlify.app/anglais.html",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120740983490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120740983490243&set=a.122104658121490243",
+      "image": "four-skills.jpg",
+      "credit": "Jean-Siméon Chardin, The Young Schoolmistress, about 1737, National Gallery, London. Public domain, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-cours-distance",
@@ -1592,7 +1668,9 @@
       ],
       "url": "https://cours-a-distance-bac-pro.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120741739490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120741739490243&set=a.122104658121490243",
+      "image": "distance-learning.jpg",
+      "credit": "Cover of the course Cours à distance, Bac pro. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "lp-anglais-sky-house",
@@ -1609,7 +1687,9 @@
       ],
       "url": "https://itineraires-destinations.fr/sky-house-penthouse/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120576307490243&set=a.122120060253490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120576307490243&set=a.122120060253490243",
+      "image": "sky-house-penthouse.jpg",
+      "credit": "Childe Hassam, The Hovel and the Skyscraper, 1904, oil on canvas, Pennsylvania Academy of the Fine Arts, Philadelphia. Public domain, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-english-speaking-world-celebrations",
@@ -1625,7 +1705,9 @@
         "oral"
       ],
       "url": "https://itineraires-destinations.fr/les-fetes-du-monde-anglophone/",
-      "date": "2026-11-26"
+      "date": "2026-11-26",
+      "image": "fetes-monde-anglophone.jpg",
+      "credit": "Jean Leon Gerome Ferris, The First Thanksgiving, 1621. Public domain, via Wikimedia Commons. Image used in the sequence Festivals and cultural events."
     },
     {
       "id": "lp-anglais-destination-australia",
@@ -1645,7 +1727,9 @@
       ],
       "url": "https://itineraires-destinations.fr/destination-australia/",
       "date": "2026-11-14",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120573079490243&set=a.122120557935490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120573079490243&set=a.122120557935490243",
+      "image": "destination-australia.jpg",
+      "credit": "Tom Roberts, Holiday sketch at Coogee, 1888, Art Gallery of New South Wales. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-every-vocational-year",
@@ -1660,7 +1744,9 @@
         "travail"
       ],
       "url": "https://www.facebook.com/photo/?fbid=122120561457490243&set=a.122104658121490243",
-      "date": "2026-11-06"
+      "date": "2026-11-06",
+      "image": "english-every-vocational-year.jpg",
+      "credit": "Ford Madox Brown, Work, 1852-1865, Manchester Art Gallery. Public domain, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-may-i-help-you",
@@ -1677,7 +1763,9 @@
       ],
       "url": "https://itineraires-destinations.fr/may-i-help-you/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561223490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561223490243&set=a.122104658121490243",
+      "image": "may-i-help-you.jpg",
+      "credit": "Pietro Longhi, The Apothecary (Il Farmacista), 1752, Gallerie dell'Accademia, Venice. Public domain, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-behind-the-pass",
@@ -1693,7 +1781,9 @@
       ],
       "url": "https://itineraires-destinations.fr/behind-the-pass/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560809490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560809490243&set=a.122104658121490243",
+      "image": "behind-the-pass.jpg",
+      "credit": "Students cook in a professional training kitchen. Photo: Noriko Kudo, U.S. Army Garrison Japan, public domain, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-day-at-the-fair",
@@ -1710,7 +1800,9 @@
       ],
       "url": "https://itineraires-destinations.fr/a-day-at-the-fair/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560263490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560263490243&set=a.122104658121490243",
+      "image": "a-day-at-the-fair.jpg",
+      "credit": "Attributed to John Wilson, New York Agricultural Fair of 1850, c. 1850, oil on board, Albany Institute of History and Art. Public domain."
     },
     {
       "id": "lp-anglais-say-it-in-english",
@@ -1726,7 +1818,9 @@
       ],
       "url": "https://itineraires-destinations.fr/say-it-in-english/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120303559490243&set=a.122119021533490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120303559490243&set=a.122119021533490243",
+      "image": "say-it-in-english.jpg",
+      "credit": "John Singer Sargent, Carnation, Lily, Lily, Rose, 1885-1886, oil on canvas, Tate Britain, London. Public domain."
     },
     {
       "id": "lp-lettres-tle-mangez-le",
@@ -1783,7 +1877,9 @@
       ],
       "url": "https://chef-doeuvre-carnet.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120576025490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120576025490243&set=a.122104658121490243",
+      "image": "hesperides-chef-doeuvre.jpg",
+      "credit": "Couverture du carnet Du Jardin des Hespérides au chef-d'oeuvre. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "lp-lettres-hugo-justice-pro",
@@ -1838,7 +1934,9 @@
       ],
       "url": "https://ressources-cfa-production.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811171490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811171490243&set=a.122104658121490243",
+      "image": "cfa-production.jpg",
+      "credit": "Joseph Wright of Derby, A Blacksmith's Shop, 1771. Public domain, via Wikimedia Commons."
     },
     {
       "id": "cfa-lettres-cap-cfa",
@@ -1856,7 +1954,9 @@
       ],
       "url": "https://sommaire-ressources.netlify.app/francais.html",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120810469490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120810469490243&set=a.122104658121490243",
+      "image": "lire-ecrire-parler.jpg",
+      "credit": "Quentin Metsys, Le Prêteur et sa femme, 1514, musée du Louvre. Domaine public, Wikimedia Commons."
     },
     {
       "id": "cfa-lettres-preparer-oral",
@@ -1873,7 +1973,9 @@
       ],
       "url": "https://sommaire-ressources.netlify.app/francais.html",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120740173490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120740173490243&set=a.122104658121490243",
+      "image": "preparer-l-oral-cfa.jpg",
+      "credit": "Cesare Maccari, Cicéron dénonce Catilina, 1889, Palazzo Madama, Rome. Domaine public, Wikimedia Commons."
     },
     {
       "id": "cfa-anglais-kitchen",
@@ -1889,7 +1991,9 @@
       ],
       "url": "https://itineraires-destinations.fr/kitchen-and-everyday-life/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561055490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561055490243&set=a.122104658121490243",
+      "image": "kitchen-everyday-life.jpg",
+      "credit": "Cover of the kitchen vocabulary game, sequence Kitchen and Everyday Life. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "agri-parcours-lycees-agricoles",
@@ -1906,7 +2010,9 @@
       ],
       "url": "https://progressions-bac-pro.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120733513490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120733513490243&set=a.122104658121490243",
+      "image": "progressions-agricoles.jpg",
+      "credit": "Couverture des progressions Francais et Anglais, lycées agricoles. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "agri-anglais-what-is-this-called",
@@ -1922,7 +2028,9 @@
       ],
       "url": "https://jeu-vocabulaire-lycees-agricoles.netlify.app/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561679490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561679490243&set=a.122104658121490243",
+      "image": "what-is-this-called.jpg",
+      "credit": "Jean-Francois Millet, Le Semeur. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "agri-lettres-btsa-etranger",
@@ -1938,7 +2046,9 @@
       ],
       "url": "https://btsa-etranger-absurde.netlify.app/",
       "date": "2026-11-05",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120280021490243&set=a.122120277039490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120280021490243&set=a.122120277039490243",
+      "image": "etranger-btsa.jpg",
+      "credit": "Gustave Courbet, La mer orageuse, dit aussi La vague, 1870. Domaine public, Wikimedia Commons."
     },
     {
       "id": "agri-lettres-tle-terre-zola",
@@ -1956,7 +2066,9 @@
       ],
       "url": "https://grand-oral-terre-agri.netlify.app/",
       "date": "2026-11-05",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120276895490243&set=a.122120277039490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120276895490243&set=a.122120277039490243",
+      "image": "terre-zola.jpg",
+      "credit": "Jean-Francois Millet, Des glaneuses, 1857, musée d'Orsay, Paris. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "segpa-anglais-5e-english-in-cinquieme",
@@ -1973,7 +2085,9 @@
       ],
       "url": "https://anglais-cinquieme.netlify.app/",
       "date": "2026-11-09",
-      "facebookUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02NgmQMqonS8mRSxY9pz7AJoz9wYCvFjjAK9EKnVy8oThDRy18oQabXgWGWRr4thTCl&id=61594707303557"
+      "facebookUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02NgmQMqonS8mRSxY9pz7AJoz9wYCvFjjAK9EKnVy8oThDRy18oQabXgWGWRr4thTCl&id=61594707303557",
+      "image": "english-cinquieme.jpg",
+      "credit": "Childe Hassam, Allies Day, May 1917, oil on canvas, National Gallery of Art, Washington. Public domain."
     },
     {
       "id": "segpa-gerex-6e-3e",
@@ -1989,7 +2103,9 @@
       ],
       "url": "https://sequences-gerex-college-6e-3e.netlify.app/",
       "date": "2026-11-08",
-      "facebookUrl": "https://www.facebook.com/profile.php?id=61594707303557"
+      "facebookUrl": "https://www.facebook.com/profile.php?id=61594707303557",
+      "image": "gerex-pepite.jpg",
+      "credit": "Couverture de la ressource GEREX, une pépite à redécouvrir. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "meth-signaux-de-classe",
@@ -2005,7 +2121,9 @@
       ],
       "url": "https://itineraires-destinations.fr/signaux-de-classe/",
       "date": "2026-11-11",
-      "methodGroup": "oral"
+      "methodGroup": "oral",
+      "image": "signaux-de-classe.jpg",
+      "credit": "Pastilles de la sequence Les signaux de classe. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "meth-gerex-pepite",
@@ -2022,7 +2140,9 @@
       "url": "https://gerex-pepite-pedagogique.netlify.app/",
       "date": "2026-11-08",
       "facebookUrl": "https://www.facebook.com/profile.php?id=61594707303557",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "gerex-pepite.jpg",
+      "credit": "Couverture de la ressource GEREX, une pépite à redécouvrir. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "meth-theatre-lire-dire-jouer",
@@ -2040,7 +2160,9 @@
       "url": "https://itineraires-destinations.fr/lever-de-rideau-entrer-au-theatre/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778555490243&set=a.122104658121490243",
-      "methodGroup": "oral"
+      "methodGroup": "oral",
+      "image": "theatre-lire-dire-jouer.jpg",
+      "credit": "Honoré Daumier, Crispin et Scapin, vers 1864, musée d'Orsay, Paris. Domaine public."
     },
     {
       "id": "meth-english-punctuation",
@@ -2057,7 +2179,9 @@
       "url": "https://itineraires-destinations.fr/english-punctuation-practice/",
       "date": "2026-11-11",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778087490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "punctuation-practice.jpg",
+      "credit": "Willi Heidelbach, Metal movable type, 9 March 2003, Wikimedia Commons, CC BY 2.5."
     },
     {
       "id": "meth-writing-an-essay",
@@ -2075,7 +2199,9 @@
       "url": "https://itineraires-destinations.fr/writing-an-essay/",
       "date": "2026-11-11",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120812725490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "writing-an-essay.jpg",
+      "credit": "Albert Anker, Appliquée (Fleissig), 1886, oil on canvas. Public domain."
     },
     {
       "id": "meth-resumer-argumenter",
@@ -2093,7 +2219,9 @@
       "url": "https://resumer-et-argumenter.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120739459490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "resumer-et-argumenter.jpg",
+      "credit": "Edgar Degas, Le Bureau de coton a La Nouvelle-Orleans, 1873, musée des Beaux-Arts de Pau. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-apprendre-a-apprendre",
@@ -2110,7 +2238,9 @@
       "url": "https://sommaire-ressources.netlify.app/francais.html",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120737953490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "apprendre-a-apprendre.jpg",
+      "credit": "Albert Anker, Die Dorfschule von 1848, 1896. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-tomber-amoureux-etude",
@@ -2127,7 +2257,9 @@
       "url": "https://itineraires-destinations.fr/tomber-amoureux-de-letude/",
       "date": "2026-11-12",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120737593490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "tomber-amoureux-etude.jpg",
+      "credit": "Georg Friedrich Kersting, Homme lisant à la lampe, 1814, Musee Oskar Reinhart, Winterthour. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-cours-distance-bis",
@@ -2144,7 +2276,9 @@
       "url": "https://cours-a-distance-lycees.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120733789490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "cours-a-distance-lycees.jpg",
+      "credit": "Couverture de la ressource Cours à distance, lycées. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "meth-evaluer-progresser",
@@ -2161,7 +2295,9 @@
       "url": "https://corriger-autrement.netlify.app/evaluer-progresser.html",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120729403490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "evaluer-progresser.jpg",
+      "credit": "Jean-Siméon Chardin, The Young Schoolmistress, vers 1736. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-expanding-vocabulary",
@@ -2178,7 +2314,9 @@
       "url": "https://itineraires-destinations.fr/expanding-your-vocabulary/",
       "date": "2026-11-11",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120729109490243&set=a.122104658121490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "building-vocabulary.jpg",
+      "credit": "Thomas Eakins, The Writing Master, 1882, The Metropolitan Museum of Art, New York. Public domain (CC0), Wikimedia Commons."
     },
     {
       "id": "meth-fiches-gerex",
@@ -2195,7 +2333,9 @@
       "url": "https://fiches-gerex-tous-niveaux-lycees-pro-et-generaux.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120581491490243&set=a.122119021533490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "fiches-gerex.jpg",
+      "credit": "Jean-Siméon Chardin, Still Life with Attributes of the Arts, 1766. Domaine public, Wikimedia Commons."
     },
     {
       "id": "meth-espace-soutien-gerex",
@@ -2212,7 +2352,9 @@
       "url": "https://espace-soutien-gerex.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120581245490243&set=a.122119021533490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "espace-soutien-gerex.jpg",
+      "credit": "Couverture de la ressource Espace soutien GEREX. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "meth-ecouter-noter-retenir",
@@ -2230,7 +2372,9 @@
       "url": "https://theatre-classique-ecouter-noter-memoriser.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120580825490243&set=a.122119021533490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "ecouter-noter-retenir.jpg",
+      "credit": "Nikolai Bogdanov-Belski, L'Ecole de village, huile sur toile. Domaine public."
     },
     {
       "id": "meth-pedagogie-reussite",
@@ -2248,8 +2392,8 @@
       "date": "2026-11-19",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120580171490243&set=a.122119021533490243",
       "methodGroup": "dissertation",
-      "image": "my-working-day.jpg",
-      "credit": "William Powell Frith, The Derby Day, 1856 to 1858, oil on canvas, Tate Britain, London. Public domain."
+      "image": "pedagogie-reussite.jpg",
+      "credit": "William Powell Frith, The Derby Day, 1856-1858, oil on canvas, Tate Britain, London. Public domain."
     },
     {
       "id": "meth-trame-batir-annee",
@@ -2266,7 +2410,9 @@
       "url": "https://trame-lycee.netlify.app/",
       "date": "2026-11-07",
       "facebookUrl": "https://www.facebook.com/photo/?fbid=122120577621490243&set=a.122119041117490243",
-      "methodGroup": "dissertation"
+      "methodGroup": "dissertation",
+      "image": "trame-annee.jpg",
+      "credit": "Jean-Siméon Chardin, Attributs de la musique, 1765. Domaine public, Wikimedia Commons."
     },
     {
       "id": "segpa-lettres-4e-annee-brevet",
@@ -2386,7 +2532,9 @@
         "culture"
       ],
       "url": "https://itineraires-destinations.fr/malraux-gombrich/",
-      "date": "2026-11-10"
+      "date": "2026-11-10",
+      "image": "voix-du-silence.jpg",
+      "credit": "André Malraux. Photo: Anefo, Nationaal Archief (Pays-Bas), CC0, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-banksy-who-owns-an-anonymous-voice",
@@ -3054,7 +3202,9 @@
       ],
       "url": "https://itineraires-destinations.fr/destination-australia/",
       "date": "2026-11-14",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120573079490243&set=a.122120557935490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120573079490243&set=a.122120557935490243",
+      "image": "destination-australia.jpg",
+      "credit": "Tom Roberts, Holiday sketch at Coogee, 1888, Art Gallery of New South Wales. Domaine public, via Wikimedia Commons."
     },
     {
       "id": "lg-anglais-expanding-vocabulary",
@@ -3073,7 +3223,9 @@
       ],
       "url": "https://itineraires-destinations.fr/expanding-your-vocabulary/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120729109490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120729109490243&set=a.122104658121490243",
+      "image": "building-vocabulary.jpg",
+      "credit": "Thomas Eakins, The Writing Master, 1882, The Metropolitan Museum of Art, New York. Public domain (CC0), Wikimedia Commons."
     },
     {
       "id": "lg-anglais-english-punctuation",
@@ -3089,7 +3241,9 @@
       ],
       "url": "https://itineraires-destinations.fr/english-punctuation-practice/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778087490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778087490243&set=a.122104658121490243",
+      "image": "punctuation-practice.jpg",
+      "credit": "Willi Heidelbach, Metal movable type, 9 March 2003, Wikimedia Commons, CC BY 2.5."
     },
     {
       "id": "lp-anglais-licence-to-learn",
@@ -3108,7 +3262,9 @@
         "culture"
       ],
       "url": "https://itineraires-destinations.fr/licence-to-learn/",
-      "date": "2026-11-11"
+      "date": "2026-11-11",
+      "image": "licence-to-learn.jpg",
+      "credit": "Juliet Stockton, Bond... James Bond (Sean Connery), acrylic on canvas, 50 x 50 cm. © Juliet Stockton, reproduced with the artist's permission. Cover of the sequence."
     },
     {
       "id": "lp-anglais-1re-whose-land",
@@ -3125,7 +3281,9 @@
       ],
       "url": "https://itineraires-destinations.fr/whose-land-whose-water/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121737523490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122121737523490243&set=a.122104658121490243",
+      "image": "whose-land-whose-water.jpg",
+      "credit": "Photo: Tobias Alt (Tobi 87), July 2005, Peyto Lake, Banff National Park, Alberta. CC BY-SA 4.0, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-2de-green-at-work",
@@ -3176,7 +3334,9 @@
       ],
       "url": "https://itineraires-destinations.fr/english-punctuation-practice/",
       "date": "2026-11-11",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778087490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120778087490243&set=a.122104658121490243",
+      "image": "punctuation-practice.jpg",
+      "credit": "Willi Heidelbach, Metal movable type, 9 March 2003, Wikimedia Commons, CC BY 2.5."
     },
     {
       "id": "lp-anglais-quiz-metiers",
@@ -3195,7 +3355,9 @@
         "oral"
       ],
       "url": "https://itineraires-destinations.fr/quiz-metiers/",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "image": "quiz-metiers.jpg",
+      "credit": "Joseph Wright of Derby, The Blacksmith's Shop, 1771. Public domain, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-kitchen",
@@ -3211,7 +3373,9 @@
       ],
       "url": "https://itineraires-destinations.fr/kitchen-and-everyday-life/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561055490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120561055490243&set=a.122104658121490243",
+      "image": "kitchen-everyday-life.jpg",
+      "credit": "Cover of the kitchen vocabulary game, sequence Kitchen and Everyday Life. Madame Carole Paoli Pompougnac."
     },
     {
       "id": "lp-anglais-production",
@@ -3227,7 +3391,9 @@
       ],
       "url": "https://ressources-cfa-production.netlify.app/",
       "date": "2026-11-07",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811171490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120811171490243&set=a.122104658121490243",
+      "image": "cfa-production.jpg",
+      "credit": "Joseph Wright of Derby, A Blacksmith's Shop, 1771. Public domain, via Wikimedia Commons."
     },
     {
       "id": "lp-anglais-london-global-metropolis",
@@ -3244,7 +3410,9 @@
         "oral"
       ],
       "url": "https://itineraires-destinations.fr/london-global-metropolis/",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "image": "london-global-metropolis.jpg",
+      "credit": "Claude Monet, The Thames below Westminster, vers 1871, National Gallery, Londres. Domaine public, Wikimedia Commons."
     },
     {
       "id": "lp-anglais-a-wedding-in-scotland",
@@ -3261,7 +3429,9 @@
         "culture"
       ],
       "url": "https://itineraires-destinations.fr/a-wedding-in-scotland/",
-      "date": "2026-11-17"
+      "date": "2026-11-17",
+      "image": "a-wedding-in-scotland.jpg",
+      "credit": "Photo: Diliff (David Iliff), Eilean Donan Castle, 6 January 2011, CC BY-SA 3.0, Wikimedia Commons."
     },
     {
       "id": "agri-anglais-cap-exam-toolkit",
@@ -3277,7 +3447,9 @@
         "travail"
       ],
       "url": "https://itineraires-destinations.fr/exam-toolkit-cap-capa/",
-      "date": "2026-11-10"
+      "date": "2026-11-10",
+      "image": "exam-toolkit-my-working-day.jpg",
+      "credit": "The King's Library, British Library. Photo: Mike Peel (www.mikepeel.net). CC BY-SA 4.0, Wikimedia Commons."
     },
     {
       "id": "agri-anglais-day-at-the-fair",
@@ -3294,7 +3466,9 @@
       ],
       "url": "https://itineraires-destinations.fr/a-day-at-the-fair/",
       "date": "2026-11-06",
-      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560263490243&set=a.122104658121490243"
+      "facebookUrl": "https://www.facebook.com/photo/?fbid=122120560263490243&set=a.122104658121490243",
+      "image": "a-day-at-the-fair.jpg",
+      "credit": "Attributed to John Wilson, New York Agricultural Fair of 1850, c. 1850, oil on board, Albany Institute of History and Art. Public domain."
     },
     {
       "id": "lp-anglais-safe-at-work-next-step",
@@ -4106,7 +4280,9 @@
         "examen"
       ],
       "url": "https://itineraires-destinations.fr/organisation-premiere-heure/",
-      "date": "2026-11-27"
+      "date": "2026-11-27",
+      "image": "organisation-premiere-heure.jpg",
+      "credit": "Jean-Simeon Chardin, The Young Schoolmistress, vers 1737. Domaine public, Wikimedia Commons."
     },
     {
       "id": "lg-lettres-2de-ils-vecurent-malheureux",
